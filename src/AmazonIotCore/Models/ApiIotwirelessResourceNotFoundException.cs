@@ -1,0 +1,28 @@
+using System.Text.Json.Serialization;
+using AmazonIotCore.Core.Models;
+
+namespace AmazonIotCore.Models;
+
+public record ApiIotwirelessResourceNotFoundException
+{
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("Message")]
+    public string? Message { get; init; }
+
+    /// <summary>
+    /// Id of the not found resource.
+    /// </summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("ResourceId")]
+    public string? ResourceId { get; init; }
+
+    /// <summary>
+    /// Type of the font found resource.
+    /// </summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("ResourceType")]
+    public string? ResourceType { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
+}

@@ -1,0 +1,81 @@
+using System;
+using System.Text.Json.Serialization;
+using AmazonIotCore.Core.Enum;
+
+namespace AmazonIotCore.Models.Enums;
+
+/// <summary>
+/// Status of the suite run.
+/// </summary>
+[JsonConverter(typeof(StringEnumConverter<StatusSuiteRunInformation>))]
+public sealed class StatusSuiteRunInformation : OpenStringEnum<StatusSuiteRunInformation>
+{
+    private StatusSuiteRunInformation(string value) : base(value)
+    {
+    }
+
+    public static readonly StatusSuiteRunInformation Pass = new("PASS");
+
+    public static readonly StatusSuiteRunInformation Fail = new("FAIL");
+
+    public static readonly StatusSuiteRunInformation Canceled = new("CANCELED");
+
+    public static readonly StatusSuiteRunInformation Pending = new("PENDING");
+
+    public static readonly StatusSuiteRunInformation Running = new("RUNNING");
+
+    public static readonly StatusSuiteRunInformation Stopping = new("STOPPING");
+
+    public static readonly StatusSuiteRunInformation Stopped = new("STOPPED");
+
+    public static readonly StatusSuiteRunInformation PassWithWarnings = new("PASS_WITH_WARNINGS");
+
+    public static readonly StatusSuiteRunInformation Error = new("ERROR");
+
+    public TResult Match<TResult>(Func<TResult> onPass,
+        Func<TResult> onFail,
+        Func<TResult> onCanceled,
+        Func<TResult> onPending,
+        Func<TResult> onRunning,
+        Func<TResult> onStopping,
+        Func<TResult> onStopped,
+        Func<TResult> onPassWithWarnings,
+        Func<TResult> onError,
+        Func<string, TResult> otherwise) =>
+        this switch
+        {
+            _ when this == Pass => onPass(),
+            _ when this == Fail => onFail(),
+            _ when this == Canceled => onCanceled(),
+            _ when this == Pending => onPending(),
+            _ when this == Running => onRunning(),
+            _ when this == Stopping => onStopping(),
+            _ when this == Stopped => onStopped(),
+            _ when this == PassWithWarnings => onPassWithWarnings(),
+            _ when this == Error => onError(),
+            _ => otherwise(Value)
+        };
+
+    public void Match(Action onPass,
+        Action onFail,
+        Action onCanceled,
+        Action onPending,
+        Action onRunning,
+        Action onStopping,
+        Action onStopped,
+        Action onPassWithWarnings,
+        Action onError,
+        Action<string> otherwise)
+    {
+        if (this == Pass) onPass();
+        else if (this == Fail) onFail();
+        else if (this == Canceled) onCanceled();
+        else if (this == Pending) onPending();
+        else if (this == Running) onRunning();
+        else if (this == Stopping) onStopping();
+        else if (this == Stopped) onStopped();
+        else if (this == PassWithWarnings) onPassWithWarnings();
+        else if (this == Error) onError();
+        else otherwise(Value);
+    }
+}

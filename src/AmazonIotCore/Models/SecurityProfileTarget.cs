@@ -1,0 +1,21 @@
+using System;
+using System.Text.Json.Serialization;
+using AmazonIotCore.Core.Models;
+
+namespace AmazonIotCore.Models;
+
+public record SecurityProfileTarget
+{
+    /// <summary>
+    /// The ARN of the security profile.
+    /// </summary>
+    [JsonPropertyName("arn")]
+    public required string Arn
+    {
+        get;
+        init => field = value ?? throw new ArgumentNullException(nameof(value));
+    }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
+}

@@ -1,0 +1,48 @@
+using System;
+using System.Text.Json.Serialization;
+using AmazonIotCore.Core.Enum;
+
+namespace AmazonIotCore.Models.Enums;
+
+[JsonConverter(typeof(StringEnumConverter<TaskStatusVariantCkopnp>))]
+public sealed class TaskStatusVariantCkopnp : OpenStringEnum<TaskStatusVariantCkopnp>
+{
+    private TaskStatusVariantCkopnp(string value) : base(value)
+    {
+    }
+
+    public static readonly TaskStatusVariantCkopnp InProgress = new("IN_PROGRESS");
+
+    public static readonly TaskStatusVariantCkopnp Completed = new("COMPLETED");
+
+    public static readonly TaskStatusVariantCkopnp Failed = new("FAILED");
+
+    public static readonly TaskStatusVariantCkopnp Canceled = new("CANCELED");
+
+    public TResult Match<TResult>(Func<TResult> onInProgress,
+        Func<TResult> onCompleted,
+        Func<TResult> onFailed,
+        Func<TResult> onCanceled,
+        Func<string, TResult> otherwise) =>
+        this switch
+        {
+            _ when this == InProgress => onInProgress(),
+            _ when this == Completed => onCompleted(),
+            _ when this == Failed => onFailed(),
+            _ when this == Canceled => onCanceled(),
+            _ => otherwise(Value)
+        };
+
+    public void Match(Action onInProgress,
+        Action onCompleted,
+        Action onFailed,
+        Action onCanceled,
+        Action<string> otherwise)
+    {
+        if (this == InProgress) onInProgress();
+        else if (this == Completed) onCompleted();
+        else if (this == Failed) onFailed();
+        else if (this == Canceled) onCanceled();
+        else otherwise(Value);
+    }
+}

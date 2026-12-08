@@ -1,0 +1,63 @@
+using System;
+using System.Text.Json.Serialization;
+using AmazonIotCore.Core.Enum;
+
+namespace AmazonIotCore.Models.Enums;
+
+/// <summary>
+/// The completion status of this check. One of "IN_PROGRESS", "WAITING_FOR_DATA_COLLECTION", "CANCELED", "COMPLETED_COMPLIANT", "COMPLETED_NON_COMPLIANT", or "FAILED".
+/// </summary>
+[JsonConverter(typeof(StringEnumConverter<CheckRunStatus>))]
+public sealed class CheckRunStatus : OpenStringEnum<CheckRunStatus>
+{
+    private CheckRunStatus(string value) : base(value)
+    {
+    }
+
+    public static readonly CheckRunStatus InProgress = new("IN_PROGRESS");
+
+    public static readonly CheckRunStatus WaitingForDataCollection = new("WAITING_FOR_DATA_COLLECTION");
+
+    public static readonly CheckRunStatus Canceled = new("CANCELED");
+
+    public static readonly CheckRunStatus CompletedCompliant = new("COMPLETED_COMPLIANT");
+
+    public static readonly CheckRunStatus CompletedNonCompliant = new("COMPLETED_NON_COMPLIANT");
+
+    public static readonly CheckRunStatus Failed = new("FAILED");
+
+    public TResult Match<TResult>(Func<TResult> onInProgress,
+        Func<TResult> onWaitingForDataCollection,
+        Func<TResult> onCanceled,
+        Func<TResult> onCompletedCompliant,
+        Func<TResult> onCompletedNonCompliant,
+        Func<TResult> onFailed,
+        Func<string, TResult> otherwise) =>
+        this switch
+        {
+            _ when this == InProgress => onInProgress(),
+            _ when this == WaitingForDataCollection => onWaitingForDataCollection(),
+            _ when this == Canceled => onCanceled(),
+            _ when this == CompletedCompliant => onCompletedCompliant(),
+            _ when this == CompletedNonCompliant => onCompletedNonCompliant(),
+            _ when this == Failed => onFailed(),
+            _ => otherwise(Value)
+        };
+
+    public void Match(Action onInProgress,
+        Action onWaitingForDataCollection,
+        Action onCanceled,
+        Action onCompletedCompliant,
+        Action onCompletedNonCompliant,
+        Action onFailed,
+        Action<string> otherwise)
+    {
+        if (this == InProgress) onInProgress();
+        else if (this == WaitingForDataCollection) onWaitingForDataCollection();
+        else if (this == Canceled) onCanceled();
+        else if (this == CompletedCompliant) onCompletedCompliant();
+        else if (this == CompletedNonCompliant) onCompletedNonCompliant();
+        else if (this == Failed) onFailed();
+        else otherwise(Value);
+    }
+}
