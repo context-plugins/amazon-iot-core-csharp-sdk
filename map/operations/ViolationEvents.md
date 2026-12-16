@@ -13,6 +13,7 @@ Accessor: `client.ViolationEvents` · Source: `src/AmazonIotCore/Api/ViolationEv
   - required: `StartTime`, `EndTime`
 - **Query params (wire ← C#)**: `startTime` ← `StartTime`, `endTime` ← `EndTime`, `thingName` ← `ThingName`, `securityProfileName` ← `SecurityProfileName`, `behaviorCriteriaType` ← `BehaviorCriteriaType`, `listSuppressedAlerts` ← `ListSuppressedAlerts`, `verificationState` ← `VerificationState`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListViolationEventsResponse`
+- **Result**: `Task<ApiResult<ListViolationEventsResponse, ListViolationEventsError>> ListViolationEventsAsResult(ListViolationEventsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListViolationEventsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

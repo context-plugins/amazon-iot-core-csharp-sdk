@@ -12,6 +12,7 @@ Accessor: `client.CustomMetric` · Source: `src/AmazonIotCore/Api/CustomMetric.c
 - **Signature**: `CreateCustomMetric(CreateCustomMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `MetricName`
 - **Returns**: `CreateCustomMetricResponse`
+- **Result**: `Task<ApiResult<CreateCustomMetricResponse, CreateCustomMetricError>> CreateCustomMetricAsResult(CreateCustomMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateCustomMetricError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.CustomMetric` · Source: `src/AmazonIotCore/Api/CustomMetric.c
 - **Signature**: `DeleteCustomMetric(DeleteCustomMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `MetricName`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteCustomMetricError>> DeleteCustomMetricAsResult(DeleteCustomMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteCustomMetricError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -48,6 +50,7 @@ Accessor: `client.CustomMetric` · Source: `src/AmazonIotCore/Api/CustomMetric.c
 - **Signature**: `DescribeCustomMetric(DescribeCustomMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `MetricName`
 - **Returns**: `DescribeCustomMetricResponse`
+- **Result**: `Task<ApiResult<DescribeCustomMetricResponse, DescribeCustomMetricError>> DescribeCustomMetricAsResult(DescribeCustomMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeCustomMetricError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -66,6 +69,7 @@ Accessor: `client.CustomMetric` · Source: `src/AmazonIotCore/Api/CustomMetric.c
 - **Signature**: `ListCustomMetrics(ListCustomMetricsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListCustomMetricsResponse`
+- **Result**: `Task<ApiResult<ListCustomMetricsResponse, ListCustomMetricsError>> ListCustomMetricsAsResult(ListCustomMetricsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListCustomMetricsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -83,6 +87,7 @@ Accessor: `client.CustomMetric` · Source: `src/AmazonIotCore/Api/CustomMetric.c
 - **Signature**: `UpdateCustomMetric(UpdateCustomMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `MetricName`
 - **Returns**: `UpdateCustomMetricResponse`
+- **Result**: `Task<ApiResult<UpdateCustomMetricResponse, UpdateCustomMetricError>> UpdateCustomMetricAsResult(UpdateCustomMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateCustomMetricError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

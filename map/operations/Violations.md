@@ -12,6 +12,7 @@ Accessor: `client.Violations` · Source: `src/AmazonIotCore/Api/Violations.cs` �
 - **Signature**: `PutVerificationStateOnViolation(PutVerificationStateOnViolationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ViolationId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, PutVerificationStateOnViolationError>> PutVerificationStateOnViolationAsResult(PutVerificationStateOnViolationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<PutVerificationStateOnViolationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

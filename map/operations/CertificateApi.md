@@ -12,6 +12,7 @@ Accessor: `client.CertificateApi` · Source: `src/AmazonIotCore/Api/CertificateA
 - **Signature**: `RegisterCertificate(RegisterCertificateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `setAsActive` ← `SetAsActive`
 - **Returns**: `RegisterCertificateResponse`
+- **Result**: `Task<ApiResult<RegisterCertificateResponse, RegisterCertificateError>> RegisterCertificateAsResult(RegisterCertificateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RegisterCertificateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetCertificateValidationException([NotNullWhen(true)] out CertificateValidationException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetCertificateStateException([NotNullWhen(true)] out CertificateStateException? value)` [406] · `TryGetCertificateConflictException([NotNullWhen(true)] out CertificateConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -33,6 +34,7 @@ Accessor: `client.CertificateApi` · Source: `src/AmazonIotCore/Api/CertificateA
 - **Auth**: `options.Sigv4`
 - **Signature**: `RegisterCertificateWithoutCa(RegisterCertificateWithoutCaRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `RegisterCertificateWithoutCaResponse`
+- **Result**: `Task<ApiResult<RegisterCertificateWithoutCaResponse, RegisterCertificateWithoutCaError>> RegisterCertificateWithoutCaAsResult(RegisterCertificateWithoutCaRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RegisterCertificateWithoutCaError>` — **Case A (typed)**
 - **Error accessors**: `TryGetCertificateValidationException([NotNullWhen(true)] out CertificateValidationException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetCertificateStateException([NotNullWhen(true)] out CertificateStateException? value)` [406] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

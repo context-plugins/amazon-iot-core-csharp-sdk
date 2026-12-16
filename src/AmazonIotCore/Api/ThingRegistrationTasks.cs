@@ -56,6 +56,32 @@ public sealed class ThingRegistrationTasks
             cancellationToken);
 
     /// <summary>
+    /// Describe Thing Registration Task
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="DescribeThingRegistrationTaskResponse"/> of <see cref="DescribeThingRegistrationTaskError"/> instance.</returns>
+    /// <remarks>
+    /// Describes a bulk thing provisioning task. Requires permission to access the DescribeThingRegistrationTask action.
+    /// </remarks>
+    public Task<ApiResult<DescribeThingRegistrationTaskResponse, DescribeThingRegistrationTaskError>> DescribeThingRegistrationTaskAsResult(DescribeThingRegistrationTaskRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/thing-registration-tasks/{taskId}"),
+            [new TemplateParam("taskId", request.TaskId)],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<DescribeThingRegistrationTaskResponse>(),
+            DescribeThingRegistrationTaskError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// List Thing Registration Task Reports
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -70,6 +96,36 @@ public sealed class ThingRegistrationTasks
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/thing-registration-tasks/{taskId}/reports"),
+            [new TemplateParam("taskId", request.TaskId)],
+            [
+                new Param("reportType", request.ReportType),
+                new Param("nextToken", request.NextToken),
+                new Param("maxResults", request.MaxResults),
+            ],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListThingRegistrationTaskReportsResponse>(),
+            ListThingRegistrationTaskReportsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// List Thing Registration Task Reports
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListThingRegistrationTaskReportsResponse"/> of <see cref="ListThingRegistrationTaskReportsError"/> instance.</returns>
+    /// <remarks>
+    /// Information about the thing registration tasks.
+    /// </remarks>
+    public Task<ApiResult<ListThingRegistrationTaskReportsResponse, ListThingRegistrationTaskReportsError>> ListThingRegistrationTaskReportsAsResult(ListThingRegistrationTaskReportsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/thing-registration-tasks/{taskId}/reports"),
             [new TemplateParam("taskId", request.TaskId)],
             [
@@ -118,6 +174,36 @@ public sealed class ThingRegistrationTasks
             cancellationToken);
 
     /// <summary>
+    /// List Thing Registration Tasks
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListThingRegistrationTasksResponse"/> of <see cref="ListThingRegistrationTasksError"/> instance.</returns>
+    /// <remarks>
+    /// List bulk thing provisioning tasks. Requires permission to access the ListThingRegistrationTasks action.
+    /// </remarks>
+    public Task<ApiResult<ListThingRegistrationTasksResponse, ListThingRegistrationTasksError>> ListThingRegistrationTasksAsResult(ListThingRegistrationTasksRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/thing-registration-tasks"),
+            [],
+            [
+                new Param("nextToken", request.NextToken),
+                new Param("maxResults", request.MaxResults),
+                new Param("status", request.Status),
+            ],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListThingRegistrationTasksResponse>(),
+            ListThingRegistrationTasksError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Start Thing Registration Task
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -145,6 +231,32 @@ public sealed class ThingRegistrationTasks
             cancellationToken);
 
     /// <summary>
+    /// Start Thing Registration Task
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="StartThingRegistrationTaskResponse"/> of <see cref="StartThingRegistrationTaskError"/> instance.</returns>
+    /// <remarks>
+    /// Creates a bulk thing provisioning task. Requires permission to access the StartThingRegistrationTask action.
+    /// </remarks>
+    public Task<ApiResult<StartThingRegistrationTaskResponse, StartThingRegistrationTaskError>> StartThingRegistrationTaskAsResult(StartThingRegistrationTaskRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/thing-registration-tasks"),
+            [],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<StartThingRegistrationTaskResponse>(),
+            StartThingRegistrationTaskError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Stop Thing Registration Task
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -159,6 +271,32 @@ public sealed class ThingRegistrationTasks
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/thing-registration-tasks/{taskId}/cancel"),
+            [new TemplateParam("taskId", request.TaskId)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Put,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            StopThingRegistrationTaskError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Stop Thing Registration Task
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="StopThingRegistrationTaskError"/> instance.</returns>
+    /// <remarks>
+    /// Cancels a bulk thing provisioning task. Requires permission to access the StopThingRegistrationTask action.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, StopThingRegistrationTaskError>> StopThingRegistrationTaskAsResult(StopThingRegistrationTaskRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/thing-registration-tasks/{taskId}/cancel"),
             [new TemplateParam("taskId", request.TaskId)],
             [],

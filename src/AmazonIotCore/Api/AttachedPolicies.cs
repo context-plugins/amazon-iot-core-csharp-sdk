@@ -56,4 +56,34 @@ public sealed class AttachedPolicies
             _auth.Sigv4,
             requestOptions,
             cancellationToken);
+
+    /// <summary>
+    /// List Attached Policies
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListAttachedPoliciesResponse"/> of <see cref="ListAttachedPoliciesError"/> instance.</returns>
+    /// <remarks>
+    /// Lists the policies attached to the specified thing group. Requires permission to access the ListAttachedPolicies action.
+    /// </remarks>
+    public Task<ApiResult<ListAttachedPoliciesResponse, ListAttachedPoliciesError>> ListAttachedPoliciesAsResult(ListAttachedPoliciesRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/attached-policies/{target}"),
+            [new TemplateParam("target", request.Target)],
+            [
+                new Param("recursive", request.Recursive),
+                new Param("marker", request.Marker),
+                new Param("pageSize", request.PageSize),
+            ],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListAttachedPoliciesResponse>(),
+            ListAttachedPoliciesError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
 }

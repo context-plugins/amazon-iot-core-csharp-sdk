@@ -12,6 +12,7 @@ Accessor: `client.Mitigationactions` · Source: `src/AmazonIotCore/Api/Mitigatio
 - **Signature**: `CreateMitigationAction(CreateMitigationActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ActionName`
 - **Returns**: `CreateMitigationActionResponse`
+- **Result**: `Task<ApiResult<CreateMitigationActionResponse, CreateMitigationActionError>> CreateMitigationActionAsResult(CreateMitigationActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateMitigationActionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.Mitigationactions` · Source: `src/AmazonIotCore/Api/Mitigatio
 - **Signature**: `DeleteMitigationAction(DeleteMitigationActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ActionName`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteMitigationActionError>> DeleteMitigationActionAsResult(DeleteMitigationActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteMitigationActionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -48,6 +50,7 @@ Accessor: `client.Mitigationactions` · Source: `src/AmazonIotCore/Api/Mitigatio
 - **Signature**: `DescribeMitigationAction(DescribeMitigationActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ActionName`
 - **Returns**: `DescribeMitigationActionResponse`
+- **Result**: `Task<ApiResult<DescribeMitigationActionResponse, DescribeMitigationActionError>> DescribeMitigationActionAsResult(DescribeMitigationActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeMitigationActionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -66,6 +69,7 @@ Accessor: `client.Mitigationactions` · Source: `src/AmazonIotCore/Api/Mitigatio
 - **Signature**: `ListMitigationActions(ListMitigationActionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `actionType` ← `ActionType`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListMitigationActionsResponse`
+- **Result**: `Task<ApiResult<ListMitigationActionsResponse, ListMitigationActionsError>> ListMitigationActionsAsResult(ListMitigationActionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListMitigationActionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -84,6 +88,7 @@ Accessor: `client.Mitigationactions` · Source: `src/AmazonIotCore/Api/Mitigatio
 - **Signature**: `UpdateMitigationAction(UpdateMitigationActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ActionName`
 - **Returns**: `UpdateMitigationActionResponse`
+- **Result**: `Task<ApiResult<UpdateMitigationActionResponse, UpdateMitigationActionError>> UpdateMitigationActionAsResult(UpdateMitigationActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateMitigationActionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -11,6 +11,7 @@ Accessor: `client.Indexing` · Source: `src/AmazonIotCore/Api/Indexing.cs` · 2 
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetIndexingConfiguration(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetIndexingConfigurationResponse`
+- **Result**: `Task<ApiResult<GetIndexingConfigurationResponse, GetIndexingConfigurationError>> GetIndexingConfigurationAsResult(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetIndexingConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -28,6 +29,7 @@ Accessor: `client.Indexing` · Source: `src/AmazonIotCore/Api/Indexing.cs` · 2 
 - **Auth**: `options.Sigv4`
 - **Signature**: `UpdateIndexingConfiguration(UpdateIndexingConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateIndexingConfigurationError>> UpdateIndexingConfigurationAsResult(UpdateIndexingConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateIndexingConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

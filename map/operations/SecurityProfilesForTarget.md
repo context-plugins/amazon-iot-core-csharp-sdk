@@ -13,6 +13,7 @@ Accessor: `client.SecurityProfilesForTarget` · Source: `src/AmazonIotCore/Api/S
   - required: `SecurityProfileTargetArn`
 - **Query params (wire ← C#)**: `securityProfileTargetArn` ← `SecurityProfileTargetArn`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `recursive` ← `Recursive`
 - **Returns**: `ListSecurityProfilesForTargetResponse`
+- **Result**: `Task<ApiResult<ListSecurityProfilesForTargetResponse, ListSecurityProfilesForTargetError>> ListSecurityProfilesForTargetAsResult(ListSecurityProfilesForTargetRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSecurityProfilesForTargetError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -13,6 +13,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Signature**: `AssociateWirelessDeviceWithThing(AssociateWirelessDeviceWithThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, AssociateWirelessDeviceWithThingError>> AssociateWirelessDeviceWithThingAsResult(AssociateWirelessDeviceWithThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssociateWirelessDeviceWithThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -35,6 +36,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Signature**: `AssociateWirelessGatewayWithThing(AssociateWirelessGatewayWithThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, AssociateWirelessGatewayWithThingError>> AssociateWirelessGatewayWithThingAsResult(AssociateWirelessGatewayWithThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssociateWirelessGatewayWithThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -57,6 +59,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `ThingName`, `XAmznPrincipal`
 - **Query params (wire ← C#)**: `thingPrincipalType` ← `ThingPrincipalType`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, AttachThingPrincipal2Error>> AttachThingPrincipal2AsResult(AttachThingPrincipal2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AttachThingPrincipal2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -78,6 +81,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `JobId`, `ThingName`
 - **Query params (wire ← C#)**: `force` ← `Force`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, CancelJobExecutionError>> CancelJobExecutionAsResult(CancelJobExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CancelJobExecutionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInvalidStateTransitionException([NotNullWhen(true)] out InvalidStateTransitionException? value)` [409] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -97,6 +101,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Signature**: `CreateThing(CreateThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingName`
 - **Returns**: `CreateThingResponse`
+- **Result**: `Task<ApiResult<CreateThingResponse, CreateThingError>> CreateThingAsResult(CreateThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -120,6 +125,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `JobId`, `ThingName`, `ExecutionNumber`
 - **Query params (wire ← C#)**: `force` ← `Force`, `namespaceId` ← `NamespaceId`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, DeleteJobExecutionError>> DeleteJobExecutionAsResult(DeleteJobExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteJobExecutionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInvalidStateTransitionException([NotNullWhen(true)] out InvalidStateTransitionException? value)` [409] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -139,6 +145,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `ThingName`
 - **Query params (wire ← C#)**: `expectedVersion` ← `ExpectedVersion`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteThingError>> DeleteThingAsResult(DeleteThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -160,6 +167,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `JobId`, `ThingName`
 - **Query params (wire ← C#)**: `executionNumber` ← `ExecutionNumber`
 - **Returns**: `DescribeJobExecutionResponse`
+- **Result**: `Task<ApiResult<DescribeJobExecutionResponse, DescribeJobExecution2Error>> DescribeJobExecution2AsResult(DescribeJobExecution2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeJobExecution2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -178,6 +186,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Signature**: `DescribeThing(DescribeThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingName`
 - **Returns**: `DescribeThingResponse`
+- **Result**: `Task<ApiResult<DescribeThingResponse, DescribeThingError>> DescribeThingAsResult(DescribeThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -198,6 +207,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Signature**: `DetachThingPrincipal2(DetachThingPrincipal2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingName`, `XAmznPrincipal`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DetachThingPrincipal2Error>> DetachThingPrincipal2AsResult(DetachThingPrincipal2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DetachThingPrincipal2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -218,6 +228,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Signature**: `DisassociateWirelessDeviceFromThing(DisassociateWirelessDeviceFromThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DisassociateWirelessDeviceFromThingError>> DisassociateWirelessDeviceFromThingAsResult(DisassociateWirelessDeviceFromThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DisassociateWirelessDeviceFromThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -239,6 +250,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Signature**: `DisassociateWirelessGatewayFromThing(DisassociateWirelessGatewayFromThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DisassociateWirelessGatewayFromThingError>> DisassociateWirelessGatewayFromThingAsResult(DisassociateWirelessGatewayFromThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DisassociateWirelessGatewayFromThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -260,6 +272,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `JobId`
 - **Query params (wire ← C#)**: `status` ← `Status`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListJobExecutionsForJobResponse`
+- **Result**: `Task<ApiResult<ListJobExecutionsForJobResponse, ListJobExecutionsForJob2Error>> ListJobExecutionsForJob2AsResult(ListJobExecutionsForJob2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListJobExecutionsForJob2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -280,6 +293,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `ThingName`
 - **Query params (wire ← C#)**: `status` ← `Status`, `namespaceId` ← `NamespaceId`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`, `jobId` ← `JobId`
 - **Returns**: `ListJobExecutionsForThingResponse`
+- **Result**: `Task<ApiResult<ListJobExecutionsForThingResponse, ListJobExecutionsForThing2Error>> ListJobExecutionsForThing2AsResult(ListJobExecutionsForThing2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListJobExecutionsForThing2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -300,6 +314,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `ThingName`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListThingGroupsForThingResponse`
+- **Result**: `Task<ApiResult<ListThingGroupsForThingResponse, ListThingGroupsForThing2Error>> ListThingGroupsForThing2AsResult(ListThingGroupsForThing2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingGroupsForThing2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -319,6 +334,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `ThingName`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListThingPrincipalsResponse`
+- **Result**: `Task<ApiResult<ListThingPrincipalsResponse, ListThingPrincipals2Error>> ListThingPrincipals2AsResult(ListThingPrincipals2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingPrincipals2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -339,6 +355,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Signature**: `ListThings(ListThingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `attributeName` ← `AttributeName`, `attributeValue` ← `AttributeValue`, `thingTypeName` ← `ThingTypeName`, `usePrefixAttributeValue` ← `UsePrefixAttributeValue`
 - **Returns**: `ListThingsResponse`
+- **Result**: `Task<ApiResult<ListThingsResponse, ListThingsError>> ListThingsAsResult(ListThingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -359,6 +376,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `BillingGroupName`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListThingsInBillingGroupResponse`
+- **Result**: `Task<ApiResult<ListThingsInBillingGroupResponse, ListThingsInBillingGroup2Error>> ListThingsInBillingGroup2AsResult(ListThingsInBillingGroup2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingsInBillingGroup2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -378,6 +396,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
   - required: `ThingGroupName`
 - **Query params (wire ← C#)**: `recursive` ← `Recursive`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListThingsInThingGroupResponse`
+- **Result**: `Task<ApiResult<ListThingsInThingGroupResponse, ListThingsInThingGroup2Error>> ListThingsInThingGroup2AsResult(ListThingsInThingGroup2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingsInThingGroup2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -395,6 +414,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Auth**: `options.Sigv4`
 - **Signature**: `RegisterThing(RegisterThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `RegisterThingResponse`
+- **Result**: `Task<ApiResult<RegisterThingResponse, RegisterThingError>> RegisterThingAsResult(RegisterThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RegisterThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetConflictingResourceUpdateException([NotNullWhen(true)] out ConflictingResourceUpdateException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -416,6 +436,7 @@ Accessor: `client.Things` · Source: `src/AmazonIotCore/Api/Things.cs` · 21 ope
 - **Signature**: `UpdateThing(UpdateThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingName`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateThingError>> UpdateThingAsResult(UpdateThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

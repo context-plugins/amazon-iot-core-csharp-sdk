@@ -12,6 +12,7 @@ Accessor: `client.Indices` · Source: `src/AmazonIotCore/Api/Indices.cs` · 7 op
 - **Signature**: `DescribeIndex(DescribeIndexRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `IndexName`
 - **Returns**: `DescribeIndexResponse`
+- **Result**: `Task<ApiResult<DescribeIndexResponse, DescribeIndexError>> DescribeIndexAsResult(DescribeIndexRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeIndexError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -31,6 +32,7 @@ Accessor: `client.Indices` · Source: `src/AmazonIotCore/Api/Indices.cs` · 7 op
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetBucketsAggregation(GetBucketsAggregationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetBucketsAggregationResponse`
+- **Result**: `Task<ApiResult<GetBucketsAggregationResponse, GetBucketsAggregationError>> GetBucketsAggregationAsResult(GetBucketsAggregationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetBucketsAggregationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetIndexNotReadyException([NotNullWhen(true)] out IndexNotReadyException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -51,6 +53,7 @@ Accessor: `client.Indices` · Source: `src/AmazonIotCore/Api/Indices.cs` · 7 op
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetCardinality(GetCardinalityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetCardinalityResponse`
+- **Result**: `Task<ApiResult<GetCardinalityResponse, GetCardinalityError>> GetCardinalityAsResult(GetCardinalityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetCardinalityError>` — **Case A (typed)**
 - **Error accessors**: `TryGetIndexNotReadyException([NotNullWhen(true)] out IndexNotReadyException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -71,6 +74,7 @@ Accessor: `client.Indices` · Source: `src/AmazonIotCore/Api/Indices.cs` · 7 op
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetPercentiles(GetPercentilesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetPercentilesResponse`
+- **Result**: `Task<ApiResult<GetPercentilesResponse, GetPercentilesError>> GetPercentilesAsResult(GetPercentilesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetPercentilesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetIndexNotReadyException([NotNullWhen(true)] out IndexNotReadyException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -91,6 +95,7 @@ Accessor: `client.Indices` · Source: `src/AmazonIotCore/Api/Indices.cs` · 7 op
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetStatistics(GetStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetStatisticsResponse`
+- **Result**: `Task<ApiResult<GetStatisticsResponse, GetStatisticsError>> GetStatisticsAsResult(GetStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetStatisticsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetIndexNotReadyException([NotNullWhen(true)] out IndexNotReadyException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -112,6 +117,7 @@ Accessor: `client.Indices` · Source: `src/AmazonIotCore/Api/Indices.cs` · 7 op
 - **Signature**: `ListIndices(ListIndicesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListIndicesResponse`
+- **Result**: `Task<ApiResult<ListIndicesResponse, ListIndicesError>> ListIndicesAsResult(ListIndicesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListIndicesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -130,6 +136,7 @@ Accessor: `client.Indices` · Source: `src/AmazonIotCore/Api/Indices.cs` · 7 op
 - **Auth**: `options.Sigv4`
 - **Signature**: `SearchIndex(SearchIndexRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `SearchIndexResponse`
+- **Result**: `Task<ApiResult<SearchIndexResponse, SearchIndexError>> SearchIndexAsResult(SearchIndexRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SearchIndexError>` — **Case A (typed)**
 - **Error accessors**: `TryGetIndexNotReadyException([NotNullWhen(true)] out IndexNotReadyException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

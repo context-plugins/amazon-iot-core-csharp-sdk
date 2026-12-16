@@ -12,6 +12,7 @@ Accessor: `client.ThingTypes` · Source: `src/AmazonIotCore/Api/ThingTypes.cs` �
 - **Signature**: `CreateThingType(CreateThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingTypeName`
 - **Returns**: `CreateThingTypeResponse`
+- **Result**: `Task<ApiResult<CreateThingTypeResponse, CreateThingTypeError>> CreateThingTypeAsResult(CreateThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateThingTypeError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -33,6 +34,7 @@ Accessor: `client.ThingTypes` · Source: `src/AmazonIotCore/Api/ThingTypes.cs` �
 - **Signature**: `DeleteThingType(DeleteThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingTypeName`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteThingTypeError>> DeleteThingTypeAsResult(DeleteThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteThingTypeError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -52,6 +54,7 @@ Accessor: `client.ThingTypes` · Source: `src/AmazonIotCore/Api/ThingTypes.cs` �
 - **Signature**: `DeprecateThingType(DeprecateThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingTypeName`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeprecateThingTypeError>> DeprecateThingTypeAsResult(DeprecateThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeprecateThingTypeError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -72,6 +75,7 @@ Accessor: `client.ThingTypes` · Source: `src/AmazonIotCore/Api/ThingTypes.cs` �
 - **Signature**: `DescribeThingType(DescribeThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingTypeName`
 - **Returns**: `DescribeThingTypeResponse`
+- **Result**: `Task<ApiResult<DescribeThingTypeResponse, DescribeThingTypeError>> DescribeThingTypeAsResult(DescribeThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeThingTypeError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -92,6 +96,7 @@ Accessor: `client.ThingTypes` · Source: `src/AmazonIotCore/Api/ThingTypes.cs` �
 - **Signature**: `ListThingTypes(ListThingTypesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `thingTypeName` ← `ThingTypeName`
 - **Returns**: `ListThingTypesResponse`
+- **Result**: `Task<ApiResult<ListThingTypesResponse, ListThingTypesError>> ListThingTypesAsResult(ListThingTypesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingTypesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -111,6 +116,7 @@ Accessor: `client.ThingTypes` · Source: `src/AmazonIotCore/Api/ThingTypes.cs` �
 - **Signature**: `UpdateThingType(UpdateThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingTypeName`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateThingTypeError>> UpdateThingTypeAsResult(UpdateThingTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateThingTypeError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

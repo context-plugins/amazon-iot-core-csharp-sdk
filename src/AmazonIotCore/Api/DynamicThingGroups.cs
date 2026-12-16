@@ -56,6 +56,32 @@ public sealed class DynamicThingGroups
             cancellationToken);
 
     /// <summary>
+    /// Create Dynamic Thing Group
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="CreateDynamicThingGroupResponse"/> of <see cref="CreateDynamicThingGroupError"/> instance.</returns>
+    /// <remarks>
+    /// Creates a dynamic thing group. Requires permission to access the CreateDynamicThingGroup action.
+    /// </remarks>
+    public Task<ApiResult<CreateDynamicThingGroupResponse, CreateDynamicThingGroupError>> CreateDynamicThingGroupAsResult(CreateDynamicThingGroupRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/dynamic-thing-groups/{thingGroupName}"),
+            [new TemplateParam("thingGroupName", request.ThingGroupName)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<CreateDynamicThingGroupResponse>(),
+            CreateDynamicThingGroupError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Delete Dynamic Thing Group
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -83,6 +109,32 @@ public sealed class DynamicThingGroups
             cancellationToken);
 
     /// <summary>
+    /// Delete Dynamic Thing Group
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="DeleteDynamicThingGroupError"/> instance.</returns>
+    /// <remarks>
+    /// Deletes a dynamic thing group. Requires permission to access the DeleteDynamicThingGroup action.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteDynamicThingGroupError>> DeleteDynamicThingGroupAsResult(DeleteDynamicThingGroupRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/dynamic-thing-groups/{thingGroupName}"),
+            [new TemplateParam("thingGroupName", request.ThingGroupName)],
+            [new Param("expectedVersion", request.ExpectedVersion)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            DeleteDynamicThingGroupError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Update Dynamic Thing Group
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -97,6 +149,32 @@ public sealed class DynamicThingGroups
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/dynamic-thing-groups/{thingGroupName}"),
+            [new TemplateParam("thingGroupName", request.ThingGroupName)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            new HttpMethod("PATCH"),
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<UpdateDynamicThingGroupResponse>(),
+            UpdateDynamicThingGroupError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Update Dynamic Thing Group
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="UpdateDynamicThingGroupResponse"/> of <see cref="UpdateDynamicThingGroupError"/> instance.</returns>
+    /// <remarks>
+    /// Updates a dynamic thing group. Requires permission to access the UpdateDynamicThingGroup action.
+    /// </remarks>
+    public Task<ApiResult<UpdateDynamicThingGroupResponse, UpdateDynamicThingGroupError>> UpdateDynamicThingGroupAsResult(UpdateDynamicThingGroupRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/dynamic-thing-groups/{thingGroupName}"),
             [new TemplateParam("thingGroupName", request.ThingGroupName)],
             [],

@@ -13,6 +13,7 @@ Accessor: `client.SecurityProfiles` · Source: `src/AmazonIotCore/Api/SecurityPr
   - required: `SecurityProfileName`, `SecurityProfileTargetArn`
 - **Query params (wire ← C#)**: `securityProfileTargetArn` ← `SecurityProfileTargetArn`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, AttachSecurityProfileError>> AttachSecurityProfileAsResult(AttachSecurityProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AttachSecurityProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.SecurityProfiles` · Source: `src/AmazonIotCore/Api/SecurityPr
 - **Signature**: `CreateSecurityProfile(CreateSecurityProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SecurityProfileName`
 - **Returns**: `CreateSecurityProfileResponse`
+- **Result**: `Task<ApiResult<CreateSecurityProfileResponse, CreateSecurityProfileError>> CreateSecurityProfileAsResult(CreateSecurityProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateSecurityProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -52,6 +54,7 @@ Accessor: `client.SecurityProfiles` · Source: `src/AmazonIotCore/Api/SecurityPr
   - required: `SecurityProfileName`
 - **Query params (wire ← C#)**: `expectedVersion` ← `ExpectedVersion`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteSecurityProfileError>> DeleteSecurityProfileAsResult(DeleteSecurityProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteSecurityProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -69,6 +72,7 @@ Accessor: `client.SecurityProfiles` · Source: `src/AmazonIotCore/Api/SecurityPr
 - **Signature**: `DescribeSecurityProfile(DescribeSecurityProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SecurityProfileName`
 - **Returns**: `DescribeSecurityProfileResponse`
+- **Result**: `Task<ApiResult<DescribeSecurityProfileResponse, DescribeSecurityProfileError>> DescribeSecurityProfileAsResult(DescribeSecurityProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeSecurityProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -88,6 +92,7 @@ Accessor: `client.SecurityProfiles` · Source: `src/AmazonIotCore/Api/SecurityPr
   - required: `SecurityProfileName`, `SecurityProfileTargetArn`
 - **Query params (wire ← C#)**: `securityProfileTargetArn` ← `SecurityProfileTargetArn`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DetachSecurityProfileError>> DetachSecurityProfileAsResult(DetachSecurityProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DetachSecurityProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -105,6 +110,7 @@ Accessor: `client.SecurityProfiles` · Source: `src/AmazonIotCore/Api/SecurityPr
 - **Signature**: `ListSecurityProfiles(ListSecurityProfilesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `dimensionName` ← `DimensionName`, `metricName` ← `MetricName`
 - **Returns**: `ListSecurityProfilesResponse`
+- **Result**: `Task<ApiResult<ListSecurityProfilesResponse, ListSecurityProfilesError>> ListSecurityProfilesAsResult(ListSecurityProfilesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSecurityProfilesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -124,6 +130,7 @@ Accessor: `client.SecurityProfiles` · Source: `src/AmazonIotCore/Api/SecurityPr
   - required: `SecurityProfileName`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListTargetsForSecurityProfileResponse`
+- **Result**: `Task<ApiResult<ListTargetsForSecurityProfileResponse, ListTargetsForSecurityProfileError>> ListTargetsForSecurityProfileAsResult(ListTargetsForSecurityProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListTargetsForSecurityProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -143,6 +150,7 @@ Accessor: `client.SecurityProfiles` · Source: `src/AmazonIotCore/Api/SecurityPr
   - required: `SecurityProfileName`
 - **Query params (wire ← C#)**: `expectedVersion` ← `ExpectedVersion`
 - **Returns**: `UpdateSecurityProfileResponse`
+- **Result**: `Task<ApiResult<UpdateSecurityProfileResponse, UpdateSecurityProfileError>> UpdateSecurityProfileAsResult(UpdateSecurityProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateSecurityProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -14,6 +14,7 @@ Accessor: `client.Data` · Source: `src/AmazonIotCore/Api/Data.cs` · 4 operatio
   - required: `Id`, `MessageId`
 - **Query params (wire ← C#)**: `messageId` ← `MessageId`, `WirelessDeviceType` ← `WirelessDeviceType`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteQueuedMessagesError>> DeleteQueuedMessagesAsResult(DeleteQueuedMessagesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteQueuedMessagesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -36,6 +37,7 @@ Accessor: `client.Data` · Source: `src/AmazonIotCore/Api/Data.cs` · 4 operatio
   - required: `Id`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `WirelessDeviceType` ← `WirelessDeviceType`
 - **Returns**: `ListQueuedMessagesResponse`
+- **Result**: `Task<ApiResult<ListQueuedMessagesResponse, ListQueuedMessagesError>> ListQueuedMessagesAsResult(ListQueuedMessagesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListQueuedMessagesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -58,6 +60,7 @@ Accessor: `client.Data` · Source: `src/AmazonIotCore/Api/Data.cs` · 4 operatio
 - **Signature**: `SendDataToMulticastGroup(SendDataToMulticastGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `SendDataToMulticastGroupResponse`
+- **Result**: `Task<ApiResult<SendDataToMulticastGroupResponse, SendDataToMulticastGroupError>> SendDataToMulticastGroupAsResult(SendDataToMulticastGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SendDataToMulticastGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -81,6 +84,7 @@ Accessor: `client.Data` · Source: `src/AmazonIotCore/Api/Data.cs` · 4 operatio
 - **Signature**: `SendDataToWirelessDevice(SendDataToWirelessDeviceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `SendDataToWirelessDeviceResponse`
+- **Result**: `Task<ApiResult<SendDataToWirelessDeviceResponse, SendDataToWirelessDeviceError>> SendDataToWirelessDeviceAsResult(SendDataToWirelessDeviceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SendDataToWirelessDeviceError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

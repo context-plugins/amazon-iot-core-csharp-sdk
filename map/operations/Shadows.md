@@ -14,6 +14,7 @@ Accessor: `client.Shadows` · Source: `src/AmazonIotCore/Api/Shadows.cs` · 3 op
   - required: `ThingName`
 - **Query params (wire ← C#)**: `name` ← `Name`
 - **Returns**: `DeleteThingShadowResponse`
+- **Result**: `Task<ApiResult<DeleteThingShadowResponse, DeleteThingShadowError>> DeleteThingShadowAsResult(DeleteThingShadowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteThingShadowError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetMethodNotAllowedException([NotNullWhen(true)] out MethodNotAllowedException? value)` [405] · `TryGetUnsupportedDocumentEncodingException([NotNullWhen(true)] out UnsupportedDocumentEncodingException? value)` [415] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -39,6 +40,7 @@ Accessor: `client.Shadows` · Source: `src/AmazonIotCore/Api/Shadows.cs` · 3 op
   - required: `ThingName`
 - **Query params (wire ← C#)**: `name` ← `Name`
 - **Returns**: `GetThingShadowResponse`
+- **Result**: `Task<ApiResult<GetThingShadowResponse, GetThingShadowError>> GetThingShadowAsResult(GetThingShadowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetThingShadowError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetMethodNotAllowedException([NotNullWhen(true)] out MethodNotAllowedException? value)` [405] · `TryGetUnsupportedDocumentEncodingException([NotNullWhen(true)] out UnsupportedDocumentEncodingException? value)` [415] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -64,6 +66,7 @@ Accessor: `client.Shadows` · Source: `src/AmazonIotCore/Api/Shadows.cs` · 3 op
   - required: `ThingName`
 - **Query params (wire ← C#)**: `name` ← `Name`
 - **Returns**: `UpdateThingShadowResponse`
+- **Result**: `Task<ApiResult<UpdateThingShadowResponse, UpdateThingShadowError>> UpdateThingShadowAsResult(UpdateThingShadowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateThingShadowError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetMethodNotAllowedException([NotNullWhen(true)] out MethodNotAllowedException? value)` [405] · `TryGetDataAtsIotConflictException([NotNullWhen(true)] out DataAtsIotConflictException? value)` [409] · `TryGetRequestEntityTooLargeException([NotNullWhen(true)] out RequestEntityTooLargeException? value)` [413] · `TryGetUnsupportedDocumentEncodingException([NotNullWhen(true)] out UnsupportedDocumentEncodingException? value)` [415] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

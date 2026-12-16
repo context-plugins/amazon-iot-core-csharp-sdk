@@ -54,6 +54,30 @@ public sealed class EventConfigurations
             cancellationToken);
 
     /// <summary>
+    /// Describe Event Configurations
+    /// </summary>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="DescribeEventConfigurationsResponse"/> of <see cref="DescribeEventConfigurationsError"/> instance.</returns>
+    /// <remarks>
+    /// Describes event configurations. Requires permission to access the DescribeEventConfigurations action.
+    /// </remarks>
+    public Task<ApiResult<DescribeEventConfigurationsResponse, DescribeEventConfigurationsError>> DescribeEventConfigurationsAsResult(RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/event-configurations"),
+            [],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<DescribeEventConfigurationsResponse>(),
+            DescribeEventConfigurationsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Get Resource Event Configuration
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -68,6 +92,32 @@ public sealed class EventConfigurations
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/event-configurations/{Identifier}"),
+            [new TemplateParam("Identifier", request.Identifier)],
+            [new Param("identifierType", request.IdentifierType), new Param("partnerType", request.PartnerType)],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetResourceEventConfigurationResponse>(),
+            GetResourceEventConfigurationError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Get Resource Event Configuration
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetResourceEventConfigurationResponse"/> of <see cref="GetResourceEventConfigurationError"/> instance.</returns>
+    /// <remarks>
+    /// Get the event configuration for a particular resource identifier.
+    /// </remarks>
+    public Task<ApiResult<GetResourceEventConfigurationResponse, GetResourceEventConfigurationError>> GetResourceEventConfigurationAsResult(GetResourceEventConfigurationRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/event-configurations/{Identifier}"),
             [new TemplateParam("Identifier", request.Identifier)],
             [new Param("identifierType", request.IdentifierType), new Param("partnerType", request.PartnerType)],
@@ -108,6 +158,32 @@ public sealed class EventConfigurations
             cancellationToken);
 
     /// <summary>
+    /// Update Event Configurations
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="UpdateEventConfigurationsError"/> instance.</returns>
+    /// <remarks>
+    /// Updates the event configurations. Requires permission to access the UpdateEventConfigurations action.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateEventConfigurationsError>> UpdateEventConfigurationsAsResult(UpdateEventConfigurationsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/event-configurations"),
+            [],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            new HttpMethod("PATCH"),
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            UpdateEventConfigurationsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Update Resource Event Configuration
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -122,6 +198,32 @@ public sealed class EventConfigurations
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/event-configurations/{Identifier}"),
+            [new TemplateParam("Identifier", request.Identifier)],
+            [new Param("identifierType", request.IdentifierType), new Param("partnerType", request.PartnerType)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            new HttpMethod("PATCH"),
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            UpdateResourceEventConfigurationError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Update Resource Event Configuration
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="UpdateResourceEventConfigurationError"/> instance.</returns>
+    /// <remarks>
+    /// Update the event configuration for a particular resource identifier.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateResourceEventConfigurationError>> UpdateResourceEventConfigurationAsResult(UpdateResourceEventConfigurationRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/event-configurations/{Identifier}"),
             [new TemplateParam("Identifier", request.Identifier)],
             [new Param("identifierType", request.IdentifierType), new Param("partnerType", request.PartnerType)],

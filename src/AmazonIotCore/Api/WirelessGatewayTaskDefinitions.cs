@@ -56,6 +56,32 @@ public sealed class WirelessGatewayTaskDefinitions
             cancellationToken);
 
     /// <summary>
+    /// Create Wireless Gateway Task Definition
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="CreateWirelessGatewayTaskDefinitionResponse"/> of <see cref="CreateWirelessGatewayTaskDefinitionError"/> instance.</returns>
+    /// <remarks>
+    /// Creates a gateway task definition.
+    /// </remarks>
+    public Task<ApiResult<CreateWirelessGatewayTaskDefinitionResponse, CreateWirelessGatewayTaskDefinitionError>> CreateWirelessGatewayTaskDefinitionAsResult(CreateWirelessGatewayTaskDefinitionRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/wireless-gateway-task-definitions"),
+            [],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<CreateWirelessGatewayTaskDefinitionResponse>(),
+            CreateWirelessGatewayTaskDefinitionError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Delete Wireless Gateway Task Definition
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -70,6 +96,32 @@ public sealed class WirelessGatewayTaskDefinitions
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/wireless-gateway-task-definitions/{Id}"),
+            [new TemplateParam("Id", request.Id)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            DeleteWirelessGatewayTaskDefinitionError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Delete Wireless Gateway Task Definition
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="DeleteWirelessGatewayTaskDefinitionError"/> instance.</returns>
+    /// <remarks>
+    /// Deletes a wireless gateway task definition. Deleting this task definition does not affect tasks that are currently in progress.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteWirelessGatewayTaskDefinitionError>> DeleteWirelessGatewayTaskDefinitionAsResult(DeleteWirelessGatewayTaskDefinitionRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/wireless-gateway-task-definitions/{Id}"),
             [new TemplateParam("Id", request.Id)],
             [],
@@ -110,6 +162,32 @@ public sealed class WirelessGatewayTaskDefinitions
             cancellationToken);
 
     /// <summary>
+    /// Get Wireless Gateway Task Definition
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetWirelessGatewayTaskDefinitionResponse"/> of <see cref="GetWirelessGatewayTaskDefinitionError"/> instance.</returns>
+    /// <remarks>
+    /// Gets information about a wireless gateway task definition.
+    /// </remarks>
+    public Task<ApiResult<GetWirelessGatewayTaskDefinitionResponse, GetWirelessGatewayTaskDefinitionError>> GetWirelessGatewayTaskDefinitionAsResult(GetWirelessGatewayTaskDefinitionRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/wireless-gateway-task-definitions/{Id}"),
+            [new TemplateParam("Id", request.Id)],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetWirelessGatewayTaskDefinitionResponse>(),
+            GetWirelessGatewayTaskDefinitionError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// List Wireless Gateway Task Definitions
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -124,6 +202,36 @@ public sealed class WirelessGatewayTaskDefinitions
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/wireless-gateway-task-definitions"),
+            [],
+            [
+                new Param("maxResults", request.MaxResults),
+                new Param("nextToken", request.NextToken),
+                new Param("taskDefinitionType", request.TaskDefinitionType),
+            ],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListWirelessGatewayTaskDefinitionsResponse>(),
+            ListWirelessGatewayTaskDefinitionsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// List Wireless Gateway Task Definitions
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListWirelessGatewayTaskDefinitionsResponse"/> of <see cref="ListWirelessGatewayTaskDefinitionsError"/> instance.</returns>
+    /// <remarks>
+    /// List the wireless gateway tasks definitions registered to your AWS account.
+    /// </remarks>
+    public Task<ApiResult<ListWirelessGatewayTaskDefinitionsResponse, ListWirelessGatewayTaskDefinitionsError>> ListWirelessGatewayTaskDefinitionsAsResult(ListWirelessGatewayTaskDefinitionsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/wireless-gateway-task-definitions"),
             [],
             [

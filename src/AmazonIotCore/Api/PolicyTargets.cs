@@ -52,4 +52,30 @@ public sealed class PolicyTargets
             _auth.Sigv4,
             requestOptions,
             cancellationToken);
+
+    /// <summary>
+    /// List Targets For Policy
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListTargetsForPolicyResponse"/> of <see cref="ListTargetsForPolicyError"/> instance.</returns>
+    /// <remarks>
+    /// List targets for the specified policy. Requires permission to access the ListTargetsForPolicy action.
+    /// </remarks>
+    public Task<ApiResult<ListTargetsForPolicyResponse, ListTargetsForPolicyError>> ListTargetsForPolicyAsResult(ListTargetsForPolicyRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/policy-targets/{policyName}"),
+            [new TemplateParam("policyName", request.PolicyName)],
+            [new Param("marker", request.Marker), new Param("pageSize", request.PageSize)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListTargetsForPolicyResponse>(),
+            ListTargetsForPolicyError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
 }

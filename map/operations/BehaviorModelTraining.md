@@ -12,6 +12,7 @@ Accessor: `client.BehaviorModelTraining` · Source: `src/AmazonIotCore/Api/Behav
 - **Signature**: `GetBehaviorModelTrainingSummaries(GetBehaviorModelTrainingSummariesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `securityProfileName` ← `SecurityProfileName`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetBehaviorModelTrainingSummariesResponse`
+- **Result**: `Task<ApiResult<GetBehaviorModelTrainingSummariesResponse, GetBehaviorModelTrainingSummariesError>> GetBehaviorModelTrainingSummariesAsResult(GetBehaviorModelTrainingSummariesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetBehaviorModelTrainingSummariesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

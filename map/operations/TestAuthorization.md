@@ -12,6 +12,7 @@ Accessor: `client.TestAuthorization` · Source: `src/AmazonIotCore/Api/TestAutho
 - **Signature**: `TestAuthorizationInvoke(TestAuthorizationOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `clientId` ← `ClientId`
 - **Returns**: `TestAuthorizationResponse`
+- **Result**: `Task<ApiResult<TestAuthorizationResponse, TestAuthorizationError>> TestAuthorizationInvokeAsResult(TestAuthorizationOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<TestAuthorizationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -12,6 +12,7 @@ Accessor: `client.Confirmdestination` · Source: `src/AmazonIotCore/Api/Confirmd
 - **Signature**: `ConfirmTopicRuleDestination(ConfirmTopicRuleDestinationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ConfirmationToken`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, ConfirmTopicRuleDestinationError>> ConfirmTopicRuleDestinationAsResult(ConfirmTopicRuleDestinationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ConfirmTopicRuleDestinationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetConflictingResourceUpdateException([NotNullWhen(true)] out ConflictingResourceUpdateException? value)` [409] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

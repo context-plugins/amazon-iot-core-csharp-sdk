@@ -12,6 +12,7 @@ Accessor: `client.CacertificateApi` · Source: `src/AmazonIotCore/Api/Cacertific
 - **Signature**: `DeleteCaCertificate(DeleteCaCertificateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CertificateId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteCaCertificateError>> DeleteCaCertificateAsResult(DeleteCaCertificateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteCaCertificateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetCertificateStateException([NotNullWhen(true)] out CertificateStateException? value)` [406] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.CacertificateApi` · Source: `src/AmazonIotCore/Api/Cacertific
 - **Signature**: `DescribeCaCertificate(DescribeCaCertificateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CertificateId`
 - **Returns**: `DescribeCaCertificateResponse`
+- **Result**: `Task<ApiResult<DescribeCaCertificateResponse, DescribeCaCertificateError>> DescribeCaCertificateAsResult(DescribeCaCertificateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeCaCertificateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -52,6 +54,7 @@ Accessor: `client.CacertificateApi` · Source: `src/AmazonIotCore/Api/Cacertific
 - **Signature**: `RegisterCaCertificate(RegisterCaCertificateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `setAsActive` ← `SetAsActive`, `allowAutoRegistration` ← `AllowAutoRegistration`
 - **Returns**: `RegisterCaCertificateResponse`
+- **Result**: `Task<ApiResult<RegisterCaCertificateResponse, RegisterCaCertificateError>> RegisterCaCertificateAsResult(RegisterCaCertificateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RegisterCaCertificateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetCertificateValidationException([NotNullWhen(true)] out CertificateValidationException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -76,6 +79,7 @@ Accessor: `client.CacertificateApi` · Source: `src/AmazonIotCore/Api/Cacertific
   - required: `CertificateId`
 - **Query params (wire ← C#)**: `newStatus` ← `NewStatus`, `newAutoRegistrationStatus` ← `NewAutoRegistrationStatus`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, UpdateCaCertificateError>> UpdateCaCertificateAsResult(UpdateCaCertificateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateCaCertificateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

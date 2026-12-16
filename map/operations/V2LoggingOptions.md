@@ -12,6 +12,7 @@ Accessor: `client.V2LoggingOptions` · Source: `src/AmazonIotCore/Api/V2LoggingO
 - **Signature**: `GetV2LoggingOptions2(GetV2LoggingOptions2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `verbose` ← `Verbose`
 - **Returns**: `GetV2LoggingOptionsResponse`
+- **Result**: `Task<ApiResult<GetV2LoggingOptionsResponse, GetV2LoggingOptions2Error>> GetV2LoggingOptions2AsResult(GetV2LoggingOptions2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetV2LoggingOptions2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetNotConfiguredException([NotNullWhen(true)] out NotConfiguredException? value)` [404] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -29,6 +30,7 @@ Accessor: `client.V2LoggingOptions` · Source: `src/AmazonIotCore/Api/V2LoggingO
 - **Auth**: `options.Sigv4`
 - **Signature**: `SetV2LoggingOptions2(SetV2LoggingOptions2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, SetV2LoggingOptions2Error>> SetV2LoggingOptions2AsResult(SetV2LoggingOptions2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SetV2LoggingOptions2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

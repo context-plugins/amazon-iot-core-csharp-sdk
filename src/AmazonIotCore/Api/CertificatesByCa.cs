@@ -55,4 +55,34 @@ public sealed class CertificatesByCa
             _auth.Sigv4,
             requestOptions,
             cancellationToken);
+
+    /// <summary>
+    /// List Certificates By CA
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListCertificatesByCaResponse"/> of <see cref="ListCertificatesByCaError"/> instance.</returns>
+    /// <remarks>
+    /// List the device certificates signed by the specified CA certificate. Requires permission to access the ListCertificatesByCA action.
+    /// </remarks>
+    public Task<ApiResult<ListCertificatesByCaResponse, ListCertificatesByCaError>> ListCertificatesByCaAsResult(ListCertificatesByCaRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/certificates-by-ca/{caCertificateId}"),
+            [new TemplateParam("caCertificateId", request.CaCertificateId)],
+            [
+                new Param("pageSize", request.PageSize),
+                new Param("marker", request.Marker),
+                new Param("isAscendingOrder", request.IsAscendingOrder),
+            ],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListCertificatesByCaResponse>(),
+            ListCertificatesByCaError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
 }

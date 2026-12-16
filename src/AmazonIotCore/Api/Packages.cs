@@ -56,6 +56,32 @@ public sealed class Packages
             cancellationToken);
 
     /// <summary>
+    /// Create Package
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="CreatePackageResponse"/> of <see cref="CreatePackageError"/> instance.</returns>
+    /// <remarks>
+    /// Creates an IoT software package that can be deployed to your fleet. Requires permission to access the CreatePackage and GetIndexingConfiguration actions.
+    /// </remarks>
+    public Task<ApiResult<CreatePackageResponse, CreatePackageError>> CreatePackageAsResult(CreatePackageRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/packages/{packageName}"),
+            [new TemplateParam("packageName", request.PackageName)],
+            [new Param("clientToken", request.ClientToken)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Put,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<CreatePackageResponse>(),
+            CreatePackageError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Delete Package
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -70,6 +96,32 @@ public sealed class Packages
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/packages/{packageName}"),
+            [new TemplateParam("packageName", request.PackageName)],
+            [new Param("clientToken", request.ClientToken)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            DeletePackageError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Delete Package
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="DeletePackageError"/> instance.</returns>
+    /// <remarks>
+    /// Deletes a specific version from a software package. Note: All package versions must be deleted before deleting the software package. Requires permission to access the DeletePackageVersion action.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeletePackageError>> DeletePackageAsResult(DeletePackageRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/packages/{packageName}"),
             [new TemplateParam("packageName", request.PackageName)],
             [new Param("clientToken", request.ClientToken)],
@@ -110,6 +162,32 @@ public sealed class Packages
             cancellationToken);
 
     /// <summary>
+    /// Get Package
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetPackageResponse"/> of <see cref="GetPackageError"/> instance.</returns>
+    /// <remarks>
+    /// Gets information about the specified software package. Requires permission to access the GetPackage action.
+    /// </remarks>
+    public Task<ApiResult<GetPackageResponse, GetPackageError>> GetPackageAsResult(GetPackageRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/packages/{packageName}"),
+            [new TemplateParam("packageName", request.PackageName)],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetPackageResponse>(),
+            GetPackageError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// List Packages
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -137,6 +215,32 @@ public sealed class Packages
             cancellationToken);
 
     /// <summary>
+    /// List Packages
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListPackagesResponse"/> of <see cref="ListPackagesError"/> instance.</returns>
+    /// <remarks>
+    /// Lists the software packages associated to the account. Requires permission to access the ListPackages action.
+    /// </remarks>
+    public Task<ApiResult<ListPackagesResponse, ListPackagesError>> ListPackagesAsResult(ListPackagesRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/packages"),
+            [],
+            [new Param("maxResults", request.MaxResults), new Param("nextToken", request.NextToken)],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListPackagesResponse>(),
+            ListPackagesError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Update Package
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -151,6 +255,32 @@ public sealed class Packages
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/packages/{packageName}"),
+            [new TemplateParam("packageName", request.PackageName)],
+            [new Param("clientToken", request.ClientToken)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            new HttpMethod("PATCH"),
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            UpdatePackageError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Update Package
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="UpdatePackageError"/> instance.</returns>
+    /// <remarks>
+    /// Updates the supported fields for a specific software package. Requires permission to access the UpdatePackage and GetIndexingConfiguration actions.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdatePackageError>> UpdatePackageAsResult(UpdatePackageRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/packages/{packageName}"),
             [new TemplateParam("packageName", request.PackageName)],
             [new Param("clientToken", request.ClientToken)],

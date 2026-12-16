@@ -13,6 +13,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
   - required: `PackageName`, `VersionName`
 - **Query params (wire ← C#)**: `clientToken` ← `ClientToken`
 - **Returns**: `CreatePackageVersionResponse`
+- **Result**: `Task<ApiResult<CreatePackageVersionResponse, CreatePackageVersionError>> CreatePackageVersionAsResult(CreatePackageVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreatePackageVersionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -34,6 +35,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
   - required: `PolicyName`
 - **Query params (wire ← C#)**: `setAsDefault` ← `SetAsDefault`
 - **Returns**: `CreatePolicyVersionResponse`
+- **Result**: `Task<ApiResult<CreatePolicyVersionResponse, CreatePolicyVersion2Error>> CreatePolicyVersion2AsResult(CreatePolicyVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreatePolicyVersion2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetVersionsLimitExceededException([NotNullWhen(true)] out VersionsLimitExceededException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -57,6 +59,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
   - required: `TemplateName`
 - **Query params (wire ← C#)**: `setAsDefault` ← `SetAsDefault`
 - **Returns**: `CreateProvisioningTemplateVersionResponse`
+- **Result**: `Task<ApiResult<CreateProvisioningTemplateVersionResponse, CreateProvisioningTemplateVersion2Error>> CreateProvisioningTemplateVersion2AsResult(CreateProvisioningTemplateVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateProvisioningTemplateVersion2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictingResourceUpdateException([NotNullWhen(true)] out ConflictingResourceUpdateException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -79,6 +82,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
   - required: `PackageName`, `VersionName`
 - **Query params (wire ← C#)**: `clientToken` ← `ClientToken`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeletePackageVersionError>> DeletePackageVersionAsResult(DeletePackageVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeletePackageVersionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -95,6 +99,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
 - **Signature**: `DeletePolicyVersion2(DeletePolicyVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `PolicyName`, `PolicyVersionId`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, DeletePolicyVersion2Error>> DeletePolicyVersion2AsResult(DeletePolicyVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeletePolicyVersion2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetDeleteConflictException([NotNullWhen(true)] out DeleteConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -115,6 +120,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
 - **Signature**: `DeleteProvisioningTemplateVersion2(DeleteProvisioningTemplateVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TemplateName`, `VersionId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteProvisioningTemplateVersion2Error>> DeleteProvisioningTemplateVersion2AsResult(DeleteProvisioningTemplateVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteProvisioningTemplateVersion2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictingResourceUpdateException([NotNullWhen(true)] out ConflictingResourceUpdateException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -134,6 +140,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
 - **Signature**: `DescribeProvisioningTemplateVersion2(DescribeProvisioningTemplateVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TemplateName`, `VersionId`
 - **Returns**: `DescribeProvisioningTemplateVersionResponse`
+- **Result**: `Task<ApiResult<DescribeProvisioningTemplateVersionResponse, DescribeProvisioningTemplateVersion2Error>> DescribeProvisioningTemplateVersion2AsResult(DescribeProvisioningTemplateVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeProvisioningTemplateVersion2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -153,6 +160,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
 - **Signature**: `GetPackageVersion(GetPackageVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `PackageName`, `VersionName`
 - **Returns**: `GetPackageVersionResponse`
+- **Result**: `Task<ApiResult<GetPackageVersionResponse, GetPackageVersionError>> GetPackageVersionAsResult(GetPackageVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetPackageVersionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -171,6 +179,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
 - **Signature**: `GetPolicyVersion2(GetPolicyVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `PolicyName`, `PolicyVersionId`
 - **Returns**: `GetPolicyVersionResponse`
+- **Result**: `Task<ApiResult<GetPolicyVersionResponse, GetPolicyVersion2Error>> GetPolicyVersion2AsResult(GetPolicyVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetPolicyVersion2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -192,6 +201,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
   - required: `PackageName`
 - **Query params (wire ← C#)**: `status` ← `Status`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListPackageVersionsResponse`
+- **Result**: `Task<ApiResult<ListPackageVersionsResponse, ListPackageVersionsError>> ListPackageVersionsAsResult(ListPackageVersionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListPackageVersionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -210,6 +220,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
 - **Signature**: `ListPolicyVersions2(ListPolicyVersions2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `PolicyName`
 - **Returns**: `ListPolicyVersionsResponse`
+- **Result**: `Task<ApiResult<ListPolicyVersionsResponse, ListPolicyVersions2Error>> ListPolicyVersions2AsResult(ListPolicyVersions2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListPolicyVersions2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -231,6 +242,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
   - required: `TemplateName`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListProvisioningTemplateVersionsResponse`
+- **Result**: `Task<ApiResult<ListProvisioningTemplateVersionsResponse, ListProvisioningTemplateVersions2Error>> ListProvisioningTemplateVersions2AsResult(ListProvisioningTemplateVersions2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListProvisioningTemplateVersions2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -250,6 +262,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
 - **Signature**: `SetDefaultPolicyVersion2(SetDefaultPolicyVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `PolicyName`, `PolicyVersionId`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, SetDefaultPolicyVersion2Error>> SetDefaultPolicyVersion2AsResult(SetDefaultPolicyVersion2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SetDefaultPolicyVersion2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -270,6 +283,7 @@ Accessor: `client.Versions` · Source: `src/AmazonIotCore/Api/Versions.cs` · 14
   - required: `PackageName`, `VersionName`
 - **Query params (wire ← C#)**: `clientToken` ← `ClientToken`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdatePackageVersionError>> UpdatePackageVersionAsResult(UpdatePackageVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdatePackageVersionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

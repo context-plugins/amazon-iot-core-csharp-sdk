@@ -13,6 +13,7 @@ Accessor: `client.WirelessDeviceImportTaskApi` · Source: `src/AmazonIotCore/Api
 - **Signature**: `DeleteWirelessDeviceImportTask(DeleteWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteWirelessDeviceImportTaskError>> DeleteWirelessDeviceImportTaskAsResult(DeleteWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteWirelessDeviceImportTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -34,6 +35,7 @@ Accessor: `client.WirelessDeviceImportTaskApi` · Source: `src/AmazonIotCore/Api
 - **Signature**: `GetWirelessDeviceImportTask(GetWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `GetWirelessDeviceImportTaskResponse`
+- **Result**: `Task<ApiResult<GetWirelessDeviceImportTaskResponse, GetWirelessDeviceImportTaskError>> GetWirelessDeviceImportTaskAsResult(GetWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetWirelessDeviceImportTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -57,6 +59,7 @@ Accessor: `client.WirelessDeviceImportTaskApi` · Source: `src/AmazonIotCore/Api
   - required: `Id`
 - **Query params (wire ← C#)**: `id` ← `Id`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`, `status` ← `Status`
 - **Returns**: `ListDevicesForWirelessDeviceImportTaskResponse`
+- **Result**: `Task<ApiResult<ListDevicesForWirelessDeviceImportTaskResponse, ListDevicesForWirelessDeviceImportTaskError>> ListDevicesForWirelessDeviceImportTaskAsResult(ListDevicesForWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListDevicesForWirelessDeviceImportTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -80,6 +83,7 @@ Accessor: `client.WirelessDeviceImportTaskApi` · Source: `src/AmazonIotCore/Api
 - **Signature**: `ListWirelessDeviceImportTasks2(ListWirelessDeviceImportTasks2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListWirelessDeviceImportTasksResponse`
+- **Result**: `Task<ApiResult<ListWirelessDeviceImportTasksResponse, ListWirelessDeviceImportTasks2Error>> ListWirelessDeviceImportTasks2AsResult(ListWirelessDeviceImportTasks2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListWirelessDeviceImportTasks2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -101,6 +105,7 @@ Accessor: `client.WirelessDeviceImportTaskApi` · Source: `src/AmazonIotCore/Api
 - **Auth**: `options.Sigv4`
 - **Signature**: `StartWirelessDeviceImportTask(StartWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `StartWirelessDeviceImportTaskResponse`
+- **Result**: `Task<ApiResult<StartWirelessDeviceImportTaskResponse, StartWirelessDeviceImportTaskError>> StartWirelessDeviceImportTaskAsResult(StartWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartWirelessDeviceImportTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -124,6 +129,7 @@ Accessor: `client.WirelessDeviceImportTaskApi` · Source: `src/AmazonIotCore/Api
 - **Signature**: `UpdateWirelessDeviceImportTask(UpdateWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateWirelessDeviceImportTaskError>> UpdateWirelessDeviceImportTaskAsResult(UpdateWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateWirelessDeviceImportTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

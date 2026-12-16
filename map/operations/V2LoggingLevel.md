@@ -13,6 +13,7 @@ Accessor: `client.V2LoggingLevel` · Source: `src/AmazonIotCore/Api/V2LoggingLev
   - required: `TargetType`, `TargetName`
 - **Query params (wire ← C#)**: `targetType` ← `TargetType`, `targetName` ← `TargetName`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, DeleteV2LoggingLevel2Error>> DeleteV2LoggingLevel2AsResult(DeleteV2LoggingLevel2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteV2LoggingLevel2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -31,6 +32,7 @@ Accessor: `client.V2LoggingLevel` · Source: `src/AmazonIotCore/Api/V2LoggingLev
 - **Signature**: `ListV2LoggingLevels2(ListV2LoggingLevels2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `targetType` ← `TargetType`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListV2LoggingLevelsResponse`
+- **Result**: `Task<ApiResult<ListV2LoggingLevelsResponse, ListV2LoggingLevels2Error>> ListV2LoggingLevels2AsResult(ListV2LoggingLevels2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListV2LoggingLevels2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetNotConfiguredException([NotNullWhen(true)] out NotConfiguredException? value)` [404] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -50,6 +52,7 @@ Accessor: `client.V2LoggingLevel` · Source: `src/AmazonIotCore/Api/V2LoggingLev
 - **Auth**: `options.Sigv4`
 - **Signature**: `SetV2LoggingLevel2(SetV2LoggingLevel2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, SetV2LoggingLevel2Error>> SetV2LoggingLevel2AsResult(SetV2LoggingLevel2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SetV2LoggingLevel2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetNotConfiguredException([NotNullWhen(true)] out NotConfiguredException? value)` [404] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

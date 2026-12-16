@@ -11,8 +11,9 @@ public record DimensionsRequest
     /// <summary>
     /// Specifies the type of dimension. Supported types: TOPIC_FILTER.
     /// </summary>
+    [JsonInclude]
     [JsonPropertyName("type")]
-    public string Type { get; } = "TOPIC_FILTER";
+    public string Type { get; private init; } = "TOPIC_FILTER";
 
     /// <summary>
     /// Specifies the value or list of values for the dimension. For TOPIC_FILTER dimensions, this is a pattern used to match the MQTT topic (for example, "admin/#").

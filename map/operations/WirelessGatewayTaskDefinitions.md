@@ -12,6 +12,7 @@ Accessor: `client.WirelessGatewayTaskDefinitions` · Source: `src/AmazonIotCore/
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateWirelessGatewayTaskDefinition(CreateWirelessGatewayTaskDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateWirelessGatewayTaskDefinitionResponse`
+- **Result**: `Task<ApiResult<CreateWirelessGatewayTaskDefinitionResponse, CreateWirelessGatewayTaskDefinitionError>> CreateWirelessGatewayTaskDefinitionAsResult(CreateWirelessGatewayTaskDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateWirelessGatewayTaskDefinitionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -35,6 +36,7 @@ Accessor: `client.WirelessGatewayTaskDefinitions` · Source: `src/AmazonIotCore/
 - **Signature**: `DeleteWirelessGatewayTaskDefinition(DeleteWirelessGatewayTaskDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteWirelessGatewayTaskDefinitionError>> DeleteWirelessGatewayTaskDefinitionAsResult(DeleteWirelessGatewayTaskDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteWirelessGatewayTaskDefinitionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -55,6 +57,7 @@ Accessor: `client.WirelessGatewayTaskDefinitions` · Source: `src/AmazonIotCore/
 - **Signature**: `GetWirelessGatewayTaskDefinition(GetWirelessGatewayTaskDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `GetWirelessGatewayTaskDefinitionResponse`
+- **Result**: `Task<ApiResult<GetWirelessGatewayTaskDefinitionResponse, GetWirelessGatewayTaskDefinitionError>> GetWirelessGatewayTaskDefinitionAsResult(GetWirelessGatewayTaskDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetWirelessGatewayTaskDefinitionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -76,6 +79,7 @@ Accessor: `client.WirelessGatewayTaskDefinitions` · Source: `src/AmazonIotCore/
 - **Signature**: `ListWirelessGatewayTaskDefinitions(ListWirelessGatewayTaskDefinitionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`, `taskDefinitionType` ← `TaskDefinitionType`
 - **Returns**: `ListWirelessGatewayTaskDefinitionsResponse`
+- **Result**: `Task<ApiResult<ListWirelessGatewayTaskDefinitionsResponse, ListWirelessGatewayTaskDefinitionsError>> ListWirelessGatewayTaskDefinitionsAsResult(ListWirelessGatewayTaskDefinitionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListWirelessGatewayTaskDefinitionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

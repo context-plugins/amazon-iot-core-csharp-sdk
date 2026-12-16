@@ -52,4 +52,30 @@ public sealed class TestAuthorization
             _auth.Sigv4,
             requestOptions,
             cancellationToken);
+
+    /// <summary>
+    /// Test Authorization
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="TestAuthorizationResponse"/> of <see cref="TestAuthorizationError"/> instance.</returns>
+    /// <remarks>
+    /// Tests if a specified principal is authorized to perform an IoT action on a specified resource. Use this to test and debug the authorization behavior of devices that connect to the IoT device gateway. Requires permission to access the TestAuthorization action.
+    /// </remarks>
+    public Task<ApiResult<TestAuthorizationResponse, TestAuthorizationError>> TestAuthorizationInvokeAsResult(TestAuthorizationOperationRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/test-authorization"),
+            [],
+            [new Param("clientId", request.ClientId)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<TestAuthorizationResponse>(),
+            TestAuthorizationError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
 }

@@ -56,6 +56,32 @@ public sealed class Session
             cancellationToken);
 
     /// <summary>
+    /// Cancel Multicast Group Session
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="CancelMulticastGroupSessionError"/> instance.</returns>
+    /// <remarks>
+    /// Cancels an existing multicast group session.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, CancelMulticastGroupSessionError>> CancelMulticastGroupSessionAsResult(CancelMulticastGroupSessionRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/multicast-groups/{Id}/session"),
+            [new TemplateParam("Id", request.Id)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            CancelMulticastGroupSessionError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Get Multicast Group Session
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -83,6 +109,32 @@ public sealed class Session
             cancellationToken);
 
     /// <summary>
+    /// Get Multicast Group Session
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetMulticastGroupSessionResponse"/> of <see cref="GetMulticastGroupSessionError"/> instance.</returns>
+    /// <remarks>
+    /// Gets information about a multicast group session.
+    /// </remarks>
+    public Task<ApiResult<GetMulticastGroupSessionResponse, GetMulticastGroupSessionError>> GetMulticastGroupSessionAsResult(GetMulticastGroupSessionRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/multicast-groups/{Id}/session"),
+            [new TemplateParam("Id", request.Id)],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetMulticastGroupSessionResponse>(),
+            GetMulticastGroupSessionError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Start Multicast Group Session
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -97,6 +149,32 @@ public sealed class Session
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/multicast-groups/{Id}/session"),
+            [new TemplateParam("Id", request.Id)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Put,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            StartMulticastGroupSessionError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Start Multicast Group Session
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="StartMulticastGroupSessionError"/> instance.</returns>
+    /// <remarks>
+    /// Starts a multicast group session.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, StartMulticastGroupSessionError>> StartMulticastGroupSessionAsResult(StartMulticastGroupSessionRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/multicast-groups/{Id}/session"),
             [new TemplateParam("Id", request.Id)],
             [],

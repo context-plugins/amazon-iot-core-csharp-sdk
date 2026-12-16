@@ -11,6 +11,7 @@ Accessor: `client.LoggingOptionsApi` · Source: `src/AmazonIotCore/Api/LoggingOp
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetLoggingOptions(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetLoggingOptionsResponse`
+- **Result**: `Task<ApiResult<GetLoggingOptionsResponse, GetLoggingOptionsError>> GetLoggingOptionsAsResult(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetLoggingOptionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -27,6 +28,7 @@ Accessor: `client.LoggingOptionsApi` · Source: `src/AmazonIotCore/Api/LoggingOp
 - **Auth**: `options.Sigv4`
 - **Signature**: `SetLoggingOptions(SetLoggingOptionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, SetLoggingOptionsError>> SetLoggingOptionsAsResult(SetLoggingOptionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SetLoggingOptionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

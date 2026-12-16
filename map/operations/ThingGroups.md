@@ -11,6 +11,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
 - **Auth**: `options.Sigv4`
 - **Signature**: `AddThingToThingGroup(AddThingToThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, AddThingToThingGroupError>> AddThingToThingGroupAsResult(AddThingToThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AddThingToThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -29,6 +30,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
 - **Signature**: `CreateThingGroup(CreateThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingGroupName`
 - **Returns**: `CreateThingGroupResponse`
+- **Result**: `Task<ApiResult<CreateThingGroupResponse, CreateThingGroupError>> CreateThingGroupAsResult(CreateThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -49,6 +51,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
   - required: `ThingGroupName`
 - **Query params (wire ← C#)**: `expectedVersion` ← `ExpectedVersion`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteThingGroupError>> DeleteThingGroupAsResult(DeleteThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -66,6 +69,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
 - **Signature**: `DescribeThingGroup(DescribeThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingGroupName`
 - **Returns**: `DescribeThingGroupResponse`
+- **Result**: `Task<ApiResult<DescribeThingGroupResponse, DescribeThingGroupError>> DescribeThingGroupAsResult(DescribeThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -84,6 +88,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
 - **Signature**: `ListThingGroups(ListThingGroupsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `parentGroup` ← `ParentGroup`, `namePrefixFilter` ← `NamePrefixFilter`, `recursive` ← `Recursive`
 - **Returns**: `ListThingGroupsResponse`
+- **Result**: `Task<ApiResult<ListThingGroupsResponse, ListThingGroupsError>> ListThingGroupsAsResult(ListThingGroupsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingGroupsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -103,6 +108,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
   - required: `ThingName`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListThingGroupsForThingResponse`
+- **Result**: `Task<ApiResult<ListThingGroupsForThingResponse, ListThingGroupsForThingError>> ListThingGroupsForThingAsResult(ListThingGroupsForThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingGroupsForThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -122,6 +128,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
   - required: `ThingGroupName`
 - **Query params (wire ← C#)**: `recursive` ← `Recursive`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListThingsInThingGroupResponse`
+- **Result**: `Task<ApiResult<ListThingsInThingGroupResponse, ListThingsInThingGroupError>> ListThingsInThingGroupAsResult(ListThingsInThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingsInThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -139,6 +146,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
 - **Auth**: `options.Sigv4`
 - **Signature**: `RemoveThingFromThingGroup(RemoveThingFromThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, RemoveThingFromThingGroupError>> RemoveThingFromThingGroupAsResult(RemoveThingFromThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RemoveThingFromThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -157,6 +165,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
 - **Signature**: `UpdateThingGroup(UpdateThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingGroupName`
 - **Returns**: `UpdateThingGroupResponse`
+- **Result**: `Task<ApiResult<UpdateThingGroupResponse, UpdateThingGroupError>> UpdateThingGroupAsResult(UpdateThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -176,6 +185,7 @@ Accessor: `client.ThingGroups` · Source: `src/AmazonIotCore/Api/ThingGroups.cs`
 - **Auth**: `options.Sigv4`
 - **Signature**: `UpdateThingGroupsForThing(UpdateThingGroupsForThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateThingGroupsForThingError>> UpdateThingGroupsForThingAsResult(UpdateThingGroupsForThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateThingGroupsForThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

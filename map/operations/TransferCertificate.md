@@ -13,6 +13,7 @@ Accessor: `client.TransferCertificate` · Source: `src/AmazonIotCore/Api/Transfe
   - required: `CertificateId`, `TargetAwsAccount`
 - **Query params (wire ← C#)**: `targetAwsAccount` ← `TargetAwsAccount`
 - **Returns**: `TransferCertificateResponse`
+- **Result**: `Task<ApiResult<TransferCertificateResponse, TransferCertificateError>> TransferCertificateInvokeAsResult(TransferCertificateOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<TransferCertificateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetCertificateStateException([NotNullWhen(true)] out CertificateStateException? value)` [406] · `TryGetTransferConflictException([NotNullWhen(true)] out TransferConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

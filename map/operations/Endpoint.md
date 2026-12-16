@@ -12,6 +12,7 @@ Accessor: `client.Endpoint` · Source: `src/AmazonIotCore/Api/Endpoint.cs` · 1 
 - **Signature**: `DescribeEndpoint(DescribeEndpointRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `endpointType` ← `EndpointType`
 - **Returns**: `DescribeEndpointResponse`
+- **Result**: `Task<ApiResult<DescribeEndpointResponse, DescribeEndpointError>> DescribeEndpointAsResult(DescribeEndpointRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeEndpointError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

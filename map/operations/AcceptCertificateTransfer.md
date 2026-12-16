@@ -13,6 +13,7 @@ Accessor: `client.AcceptCertificateTransfer` · Source: `src/AmazonIotCore/Api/A
   - required: `CertificateId`
 - **Query params (wire ← C#)**: `setAsActive` ← `SetAsActive`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, AcceptCertificateTransferError>> AcceptCertificateTransferInvokeAsResult(AcceptCertificateTransferRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AcceptCertificateTransferError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetTransferAlreadyCompletedException([NotNullWhen(true)] out TransferAlreadyCompletedException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

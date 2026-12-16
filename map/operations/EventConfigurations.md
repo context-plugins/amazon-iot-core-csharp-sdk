@@ -11,6 +11,7 @@ Accessor: `client.EventConfigurations` · Source: `src/AmazonIotCore/Api/EventCo
 - **Auth**: `options.Sigv4`
 - **Signature**: `DescribeEventConfigurations(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `DescribeEventConfigurationsResponse`
+- **Result**: `Task<ApiResult<DescribeEventConfigurationsResponse, DescribeEventConfigurationsError>> DescribeEventConfigurationsAsResult(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeEventConfigurationsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -29,6 +30,7 @@ Accessor: `client.EventConfigurations` · Source: `src/AmazonIotCore/Api/EventCo
   - required: `Identifier`, `IdentifierType`
 - **Query params (wire ← C#)**: `identifierType` ← `IdentifierType`, `partnerType` ← `PartnerType`
 - **Returns**: `GetResourceEventConfigurationResponse`
+- **Result**: `Task<ApiResult<GetResourceEventConfigurationResponse, GetResourceEventConfigurationError>> GetResourceEventConfigurationAsResult(GetResourceEventConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetResourceEventConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -50,6 +52,7 @@ Accessor: `client.EventConfigurations` · Source: `src/AmazonIotCore/Api/EventCo
 - **Auth**: `options.Sigv4`
 - **Signature**: `UpdateEventConfigurations(UpdateEventConfigurationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateEventConfigurationsError>> UpdateEventConfigurationsAsResult(UpdateEventConfigurationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateEventConfigurationsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -69,6 +72,7 @@ Accessor: `client.EventConfigurations` · Source: `src/AmazonIotCore/Api/EventCo
   - required: `Identifier`, `IdentifierType`
 - **Query params (wire ← C#)**: `identifierType` ← `IdentifierType`, `partnerType` ← `PartnerType`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateResourceEventConfigurationError>> UpdateResourceEventConfigurationAsResult(UpdateResourceEventConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateResourceEventConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -7,8 +7,9 @@ namespace AmazonIotCore.Models;
 
 public record FuotaTaskEventLogOption
 {
+    [JsonInclude]
     [JsonPropertyName("Event")]
-    public string Event { get; } = "Fuota";
+    public string Event { get; private init; } = "Fuota";
 
     [JsonPropertyName("LogLevel")]
     public required LogLevelAwsIoTLogLevelsApi LogLevel

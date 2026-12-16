@@ -13,6 +13,7 @@ Accessor: `client.Tags` · Source: `src/AmazonIotCore/Api/Tags.cs` · 7 operatio
   - required: `ResourceArn`
 - **Query params (wire ← C#)**: `resourceArn` ← `ResourceArn`, `nextToken` ← `NextToken`
 - **Returns**: `ListTagsForResourceResponse`
+- **Result**: `Task<ApiResult<ListTagsForResourceResponse, ListTagsForResourceError>> ListTagsForResourceAsResult(ListTagsForResourceOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListTagsForResourceError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.Tags` · Source: `src/AmazonIotCore/Api/Tags.cs` · 7 operatio
 - **Signature**: `ListTagsForResourceAwsIoTTagsApi(ListTagsForResourceAwsIoTTagsApiRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ResourceArn`
 - **Returns**: `ApiIotdeviceadvisorListTagsForResourceResponse`
+- **Result**: `Task<ApiResult<ApiIotdeviceadvisorListTagsForResourceResponse, ListTagsForResourceAwsIoTTagsApiError>> ListTagsForResourceAwsIoTTagsApiAsResult(ListTagsForResourceAwsIoTTagsApiRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListTagsForResourceAwsIoTTagsApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorResourceNotFoundException([NotNullWhen(true)] out ApiIotdeviceadvisorResourceNotFoundException? value)` [404] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -51,6 +53,7 @@ Accessor: `client.Tags` · Source: `src/AmazonIotCore/Api/Tags.cs` · 7 operatio
 - **Signature**: `ListTagsForResourceAwsIoTTagsApiPost(ListTagsForResourceAwsIoTTagsApiPostRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, ListTagsForResourceAwsIoTTagsApiPostError>> ListTagsForResourceAwsIoTTagsApiPostAsResult(ListTagsForResourceAwsIoTTagsApiPostRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListTagsForResourceAwsIoTTagsApiPostError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [404] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -65,6 +68,7 @@ Accessor: `client.Tags` · Source: `src/AmazonIotCore/Api/Tags.cs` · 7 operatio
 - **Auth**: `options.Sigv4`
 - **Signature**: `TagResource(TagResourceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, TagResourceError>> TagResourceAsResult(TagResourceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<TagResourceError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -85,6 +89,7 @@ Accessor: `client.Tags` · Source: `src/AmazonIotCore/Api/Tags.cs` · 7 operatio
 - **Signature**: `TagResourceAwsIoTTagsApi(TagResourceAwsIoTTagsApiRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ResourceArn`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, TagResourceAwsIoTTagsApiError>> TagResourceAwsIoTTagsApiAsResult(TagResourceAwsIoTTagsApiRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<TagResourceAwsIoTTagsApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorResourceNotFoundException([NotNullWhen(true)] out ApiIotdeviceadvisorResourceNotFoundException? value)` [404] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -105,6 +110,7 @@ Accessor: `client.Tags` · Source: `src/AmazonIotCore/Api/Tags.cs` · 7 operatio
   - required: `ResourceArn`, `TagKeys`
 - **Query params (wire ← C#)**: `resourceArn` ← `ResourceArn`, `tagKeys` ← `TagKeys`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UntagResourceError>> UntagResourceAsResult(UntagResourceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UntagResourceError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -126,6 +132,7 @@ Accessor: `client.Tags` · Source: `src/AmazonIotCore/Api/Tags.cs` · 7 operatio
   - required: `ResourceArn`, `TagKeys`
 - **Query params (wire ← C#)**: `tagKeys` ← `TagKeys`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UntagResource1Error>> UntagResource1AsResult(UntagResource1Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UntagResource1Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorResourceNotFoundException([NotNullWhen(true)] out ApiIotdeviceadvisorResourceNotFoundException? value)` [404] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

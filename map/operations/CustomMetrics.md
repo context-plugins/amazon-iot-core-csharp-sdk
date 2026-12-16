@@ -12,6 +12,7 @@ Accessor: `client.CustomMetrics` · Source: `src/AmazonIotCore/Api/CustomMetrics
 - **Signature**: `ListCustomMetrics2(ListCustomMetrics2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListCustomMetricsResponse`
+- **Result**: `Task<ApiResult<ListCustomMetricsResponse, ListCustomMetrics2Error>> ListCustomMetrics2AsResult(ListCustomMetrics2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListCustomMetrics2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

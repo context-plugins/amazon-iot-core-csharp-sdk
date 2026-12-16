@@ -9,8 +9,9 @@ namespace AmazonIotCore.Models;
 
 public record WirelessGatewayLogOption
 {
+    [JsonInclude]
     [JsonPropertyName("Type")]
-    public string Type { get; } = "LoRaWAN";
+    public string Type { get; private init; } = "LoRaWAN";
 
     [JsonPropertyName("LogLevel")]
     public required LogLevelAwsIoTLogLevelsApi LogLevel

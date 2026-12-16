@@ -12,6 +12,7 @@ Accessor: `client.FleetMetric` · Source: `src/AmazonIotCore/Api/FleetMetric.cs`
 - **Signature**: `CreateFleetMetric(CreateFleetMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `MetricName`
 - **Returns**: `CreateFleetMetricResponse`
+- **Result**: `Task<ApiResult<CreateFleetMetricResponse, CreateFleetMetricError>> CreateFleetMetricAsResult(CreateFleetMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateFleetMetricError>` — **Case A (typed)**
 - **Error accessors**: `TryGetIndexNotReadyException([NotNullWhen(true)] out IndexNotReadyException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -36,6 +37,7 @@ Accessor: `client.FleetMetric` · Source: `src/AmazonIotCore/Api/FleetMetric.cs`
   - required: `MetricName`
 - **Query params (wire ← C#)**: `expectedVersion` ← `ExpectedVersion`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, DeleteFleetMetricError>> DeleteFleetMetricAsResult(DeleteFleetMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteFleetMetricError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -55,6 +57,7 @@ Accessor: `client.FleetMetric` · Source: `src/AmazonIotCore/Api/FleetMetric.cs`
 - **Signature**: `DescribeFleetMetric(DescribeFleetMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `MetricName`
 - **Returns**: `DescribeFleetMetricResponse`
+- **Result**: `Task<ApiResult<DescribeFleetMetricResponse, DescribeFleetMetricError>> DescribeFleetMetricAsResult(DescribeFleetMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeFleetMetricError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -75,6 +78,7 @@ Accessor: `client.FleetMetric` · Source: `src/AmazonIotCore/Api/FleetMetric.cs`
 - **Signature**: `ListFleetMetrics(ListFleetMetricsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListFleetMetricsResponse`
+- **Result**: `Task<ApiResult<ListFleetMetricsResponse, ListFleetMetricsError>> ListFleetMetricsAsResult(ListFleetMetricsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListFleetMetricsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -94,6 +98,7 @@ Accessor: `client.FleetMetric` · Source: `src/AmazonIotCore/Api/FleetMetric.cs`
 - **Signature**: `UpdateFleetMetric(UpdateFleetMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `MetricName`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, UpdateFleetMetricError>> UpdateFleetMetricAsResult(UpdateFleetMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateFleetMetricError>` — **Case A (typed)**
 - **Error accessors**: `TryGetIndexNotReadyException([NotNullWhen(true)] out IndexNotReadyException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

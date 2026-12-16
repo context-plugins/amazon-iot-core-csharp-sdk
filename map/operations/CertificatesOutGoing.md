@@ -12,6 +12,7 @@ Accessor: `client.CertificatesOutGoing` · Source: `src/AmazonIotCore/Api/Certif
 - **Signature**: `ListOutgoingCertificates(ListOutgoingCertificatesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `pageSize` ← `PageSize`, `marker` ← `Marker`, `isAscendingOrder` ← `IsAscendingOrder`
 - **Returns**: `ListOutgoingCertificatesResponse`
+- **Result**: `Task<ApiResult<ListOutgoingCertificatesResponse, ListOutgoingCertificatesError>> ListOutgoingCertificatesAsResult(ListOutgoingCertificatesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListOutgoingCertificatesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

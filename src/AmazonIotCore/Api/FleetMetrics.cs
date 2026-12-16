@@ -51,4 +51,30 @@ public sealed class FleetMetrics
             _auth.Sigv4,
             requestOptions,
             cancellationToken);
+
+    /// <summary>
+    /// List Fleet Metrics
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListFleetMetricsResponse"/> of <see cref="ListFleetMetrics2Error"/> instance.</returns>
+    /// <remarks>
+    /// Lists all your fleet metrics. Requires permission to access the ListFleetMetrics action.
+    /// </remarks>
+    public Task<ApiResult<ListFleetMetricsResponse, ListFleetMetrics2Error>> ListFleetMetrics2AsResult(ListFleetMetrics2Request request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/fleet-metrics"),
+            [],
+            [new Param("nextToken", request.NextToken), new Param("maxResults", request.MaxResults)],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListFleetMetricsResponse>(),
+            ListFleetMetrics2Error.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
 }

@@ -12,6 +12,7 @@ Accessor: `client.Detect` · Source: `src/AmazonIotCore/Api/Detect.cs` · 5 oper
 - **Signature**: `CancelDetectMitigationActionsTask(CancelDetectMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, CancelDetectMitigationActionsTaskError>> CancelDetectMitigationActionsTaskAsResult(CancelDetectMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CancelDetectMitigationActionsTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -29,6 +30,7 @@ Accessor: `client.Detect` · Source: `src/AmazonIotCore/Api/Detect.cs` · 5 oper
 - **Signature**: `DescribeDetectMitigationActionsTask(DescribeDetectMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `DescribeDetectMitigationActionsTaskResponse`
+- **Result**: `Task<ApiResult<DescribeDetectMitigationActionsTaskResponse, DescribeDetectMitigationActionsTaskError>> DescribeDetectMitigationActionsTaskAsResult(DescribeDetectMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeDetectMitigationActionsTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -47,6 +49,7 @@ Accessor: `client.Detect` · Source: `src/AmazonIotCore/Api/Detect.cs` · 5 oper
 - **Signature**: `ListDetectMitigationActionsExecutions(ListDetectMitigationActionsExecutionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `taskId` ← `TaskId`, `violationId` ← `ViolationId`, `thingName` ← `ThingName`, `startTime` ← `StartTime`, `endTime` ← `EndTime`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListDetectMitigationActionsExecutionsResponse`
+- **Result**: `Task<ApiResult<ListDetectMitigationActionsExecutionsResponse, ListDetectMitigationActionsExecutionsError>> ListDetectMitigationActionsExecutionsAsResult(ListDetectMitigationActionsExecutionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListDetectMitigationActionsExecutionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -65,6 +68,7 @@ Accessor: `client.Detect` · Source: `src/AmazonIotCore/Api/Detect.cs` · 5 oper
   - required: `StartTime`, `EndTime`
 - **Query params (wire ← C#)**: `startTime` ← `StartTime`, `endTime` ← `EndTime`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListDetectMitigationActionsTasksResponse`
+- **Result**: `Task<ApiResult<ListDetectMitigationActionsTasksResponse, ListDetectMitigationActionsTasksError>> ListDetectMitigationActionsTasksAsResult(ListDetectMitigationActionsTasksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListDetectMitigationActionsTasksError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -82,6 +86,7 @@ Accessor: `client.Detect` · Source: `src/AmazonIotCore/Api/Detect.cs` · 5 oper
 - **Signature**: `StartDetectMitigationActionsTask(StartDetectMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `StartDetectMitigationActionsTaskResponse`
+- **Result**: `Task<ApiResult<StartDetectMitigationActionsTaskResponse, StartDetectMitigationActionsTaskError>> StartDetectMitigationActionsTaskAsResult(StartDetectMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartDetectMitigationActionsTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

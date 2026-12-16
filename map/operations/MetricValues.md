@@ -13,6 +13,7 @@ Accessor: `client.MetricValues` · Source: `src/AmazonIotCore/Api/MetricValues.c
   - required: `ThingName`, `MetricName`, `StartTime`, `EndTime`
 - **Query params (wire ← C#)**: `thingName` ← `ThingName`, `metricName` ← `MetricName`, `startTime` ← `StartTime`, `endTime` ← `EndTime`, `dimensionName` ← `DimensionName`, `dimensionValueOperator` ← `DimensionValueOperator`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListMetricValuesResponse`
+- **Result**: `Task<ApiResult<ListMetricValuesResponse, ListMetricValuesError>> ListMetricValuesAsResult(ListMetricValuesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListMetricValuesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -12,6 +12,7 @@ Accessor: `client.ThingRegistrationTasks` · Source: `src/AmazonIotCore/Api/Thin
 - **Signature**: `DescribeThingRegistrationTask(DescribeThingRegistrationTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `DescribeThingRegistrationTaskResponse`
+- **Result**: `Task<ApiResult<DescribeThingRegistrationTaskResponse, DescribeThingRegistrationTaskError>> DescribeThingRegistrationTaskAsResult(DescribeThingRegistrationTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeThingRegistrationTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.ThingRegistrationTasks` · Source: `src/AmazonIotCore/Api/Thin
   - required: `TaskId`, `ReportType`
 - **Query params (wire ← C#)**: `reportType` ← `ReportType`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListThingRegistrationTaskReportsResponse`
+- **Result**: `Task<ApiResult<ListThingRegistrationTaskReportsResponse, ListThingRegistrationTaskReportsError>> ListThingRegistrationTaskReportsAsResult(ListThingRegistrationTaskReportsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingRegistrationTaskReportsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -51,6 +53,7 @@ Accessor: `client.ThingRegistrationTasks` · Source: `src/AmazonIotCore/Api/Thin
 - **Signature**: `ListThingRegistrationTasks(ListThingRegistrationTasksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `status` ← `Status`
 - **Returns**: `ListThingRegistrationTasksResponse`
+- **Result**: `Task<ApiResult<ListThingRegistrationTasksResponse, ListThingRegistrationTasksError>> ListThingRegistrationTasksAsResult(ListThingRegistrationTasksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingRegistrationTasksError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -69,6 +72,7 @@ Accessor: `client.ThingRegistrationTasks` · Source: `src/AmazonIotCore/Api/Thin
 - **Auth**: `options.Sigv4`
 - **Signature**: `StartThingRegistrationTask(StartThingRegistrationTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `StartThingRegistrationTaskResponse`
+- **Result**: `Task<ApiResult<StartThingRegistrationTaskResponse, StartThingRegistrationTaskError>> StartThingRegistrationTaskAsResult(StartThingRegistrationTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartThingRegistrationTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -88,6 +92,7 @@ Accessor: `client.ThingRegistrationTasks` · Source: `src/AmazonIotCore/Api/Thin
 - **Signature**: `StopThingRegistrationTask(StopThingRegistrationTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, StopThingRegistrationTaskError>> StopThingRegistrationTaskAsResult(StopThingRegistrationTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StopThingRegistrationTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

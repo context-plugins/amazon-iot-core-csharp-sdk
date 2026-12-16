@@ -12,6 +12,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `CancelAuditMitigationActionsTask(CancelAuditMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, CancelAuditMitigationActionsTaskError>> CancelAuditMitigationActionsTaskAsResult(CancelAuditMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CancelAuditMitigationActionsTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -29,6 +30,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `CancelAuditTask(CancelAuditTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, CancelAuditTaskError>> CancelAuditTaskAsResult(CancelAuditTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CancelAuditTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -45,6 +47,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateAuditSuppression(CreateAuditSuppressionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, CreateAuditSuppressionError>> CreateAuditSuppressionAsResult(CreateAuditSuppressionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateAuditSuppressionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -64,6 +67,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `CreateScheduledAudit(CreateScheduledAuditRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ScheduledAuditName`
 - **Returns**: `CreateScheduledAuditResponse`
+- **Result**: `Task<ApiResult<CreateScheduledAuditResponse, CreateScheduledAuditError>> CreateScheduledAuditAsResult(CreateScheduledAuditRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateScheduledAuditError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -84,6 +88,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `DeleteAccountAuditConfiguration(DeleteAccountAuditConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `deleteScheduledAudits` ← `DeleteScheduledAudits`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteAccountAuditConfigurationError>> DeleteAccountAuditConfigurationAsResult(DeleteAccountAuditConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteAccountAuditConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -100,6 +105,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Auth**: `options.Sigv4`
 - **Signature**: `DeleteAuditSuppression(DeleteAuditSuppressionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteAuditSuppressionError>> DeleteAuditSuppressionAsResult(DeleteAuditSuppressionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteAuditSuppressionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -117,6 +123,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `DeleteScheduledAudit(DeleteScheduledAuditRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ScheduledAuditName`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteScheduledAuditError>> DeleteScheduledAuditAsResult(DeleteScheduledAuditRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteScheduledAuditError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -133,6 +140,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Auth**: `options.Sigv4`
 - **Signature**: `DescribeAccountAuditConfiguration(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `DescribeAccountAuditConfigurationResponse`
+- **Result**: `Task<ApiResult<DescribeAccountAuditConfigurationResponse, DescribeAccountAuditConfigurationError>> DescribeAccountAuditConfigurationAsResult(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeAccountAuditConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -149,6 +157,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `DescribeAuditFinding(DescribeAuditFindingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FindingId`
 - **Returns**: `DescribeAuditFindingResponse`
+- **Result**: `Task<ApiResult<DescribeAuditFindingResponse, DescribeAuditFindingError>> DescribeAuditFindingAsResult(DescribeAuditFindingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeAuditFindingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -167,6 +176,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `DescribeAuditMitigationActionsTask(DescribeAuditMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `DescribeAuditMitigationActionsTaskResponse`
+- **Result**: `Task<ApiResult<DescribeAuditMitigationActionsTaskResponse, DescribeAuditMitigationActionsTaskError>> DescribeAuditMitigationActionsTaskAsResult(DescribeAuditMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeAuditMitigationActionsTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -184,6 +194,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Auth**: `options.Sigv4`
 - **Signature**: `DescribeAuditSuppression(DescribeAuditSuppressionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `DescribeAuditSuppressionResponse`
+- **Result**: `Task<ApiResult<DescribeAuditSuppressionResponse, DescribeAuditSuppressionError>> DescribeAuditSuppressionAsResult(DescribeAuditSuppressionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeAuditSuppressionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -203,6 +214,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `DescribeAuditTask(DescribeAuditTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `DescribeAuditTaskResponse`
+- **Result**: `Task<ApiResult<DescribeAuditTaskResponse, DescribeAuditTaskError>> DescribeAuditTaskAsResult(DescribeAuditTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeAuditTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -221,6 +233,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `DescribeScheduledAudit(DescribeScheduledAuditRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ScheduledAuditName`
 - **Returns**: `DescribeScheduledAuditResponse`
+- **Result**: `Task<ApiResult<DescribeScheduledAuditResponse, DescribeScheduledAuditError>> DescribeScheduledAuditAsResult(DescribeScheduledAuditRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeScheduledAuditError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -238,6 +251,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Auth**: `options.Sigv4`
 - **Signature**: `ListAuditFindings(ListAuditFindingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ListAuditFindingsResponse`
+- **Result**: `Task<ApiResult<ListAuditFindingsResponse, ListAuditFindingsError>> ListAuditFindingsAsResult(ListAuditFindingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAuditFindingsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -257,6 +271,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
   - required: `TaskId`, `FindingId`
 - **Query params (wire ← C#)**: `taskId` ← `TaskId`, `findingId` ← `FindingId`, `actionStatus` ← `ActionStatus`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListAuditMitigationActionsExecutionsResponse`
+- **Result**: `Task<ApiResult<ListAuditMitigationActionsExecutionsResponse, ListAuditMitigationActionsExecutionsError>> ListAuditMitigationActionsExecutionsAsResult(ListAuditMitigationActionsExecutionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAuditMitigationActionsExecutionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -276,6 +291,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
   - required: `StartTime`, `EndTime`
 - **Query params (wire ← C#)**: `startTime` ← `StartTime`, `endTime` ← `EndTime`, `auditTaskId` ← `AuditTaskId`, `findingId` ← `FindingId`, `taskStatus` ← `TaskStatus`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListAuditMitigationActionsTasksResponse`
+- **Result**: `Task<ApiResult<ListAuditMitigationActionsTasksResponse, ListAuditMitigationActionsTasksError>> ListAuditMitigationActionsTasksAsResult(ListAuditMitigationActionsTasksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAuditMitigationActionsTasksError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -293,6 +309,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Auth**: `options.Sigv4`
 - **Signature**: `ListAuditSuppressions(ListAuditSuppressionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ListAuditSuppressionsResponse`
+- **Result**: `Task<ApiResult<ListAuditSuppressionsResponse, ListAuditSuppressionsError>> ListAuditSuppressionsAsResult(ListAuditSuppressionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAuditSuppressionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -312,6 +329,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
   - required: `StartTime`, `EndTime`
 - **Query params (wire ← C#)**: `startTime` ← `StartTime`, `endTime` ← `EndTime`, `taskType` ← `TaskType`, `taskStatus` ← `TaskStatus`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListAuditTasksResponse`
+- **Result**: `Task<ApiResult<ListAuditTasksResponse, ListAuditTasksError>> ListAuditTasksAsResult(ListAuditTasksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAuditTasksError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -332,6 +350,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
   - required: `FindingId`
 - **Query params (wire ← C#)**: `findingId` ← `FindingId`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListRelatedResourcesForAuditFindingResponse`
+- **Result**: `Task<ApiResult<ListRelatedResourcesForAuditFindingResponse, ListRelatedResourcesForAuditFindingError>> ListRelatedResourcesForAuditFindingAsResult(ListRelatedResourcesForAuditFindingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListRelatedResourcesForAuditFindingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -350,6 +369,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `ListScheduledAudits(ListScheduledAuditsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListScheduledAuditsResponse`
+- **Result**: `Task<ApiResult<ListScheduledAuditsResponse, ListScheduledAuditsError>> ListScheduledAuditsAsResult(ListScheduledAuditsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListScheduledAuditsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -367,6 +387,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `StartAuditMitigationActionsTask(StartAuditMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `TaskId`
 - **Returns**: `StartAuditMitigationActionsTaskResponse`
+- **Result**: `Task<ApiResult<StartAuditMitigationActionsTaskResponse, StartAuditMitigationActionsTaskError>> StartAuditMitigationActionsTaskAsResult(StartAuditMitigationActionsTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartAuditMitigationActionsTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -385,6 +406,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Auth**: `options.Sigv4`
 - **Signature**: `StartOnDemandAuditTask(StartOnDemandAuditTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `StartOnDemandAuditTaskResponse`
+- **Result**: `Task<ApiResult<StartOnDemandAuditTaskResponse, StartOnDemandAuditTaskError>> StartOnDemandAuditTaskAsResult(StartOnDemandAuditTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartOnDemandAuditTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -403,6 +425,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Auth**: `options.Sigv4`
 - **Signature**: `UpdateAccountAuditConfiguration(UpdateAccountAuditConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateAccountAuditConfigurationError>> UpdateAccountAuditConfigurationAsResult(UpdateAccountAuditConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateAccountAuditConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -419,6 +442,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Auth**: `options.Sigv4`
 - **Signature**: `UpdateAuditSuppression(UpdateAuditSuppressionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateAuditSuppressionError>> UpdateAuditSuppressionAsResult(UpdateAuditSuppressionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateAuditSuppressionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -437,6 +461,7 @@ Accessor: `client.Audit` · Source: `src/AmazonIotCore/Api/Audit.cs` · 25 opera
 - **Signature**: `UpdateScheduledAudit(UpdateScheduledAuditRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ScheduledAuditName`
 - **Returns**: `UpdateScheduledAuditResponse`
+- **Result**: `Task<ApiResult<UpdateScheduledAuditResponse, UpdateScheduledAuditError>> UpdateScheduledAuditAsResult(UpdateScheduledAuditRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateScheduledAuditError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

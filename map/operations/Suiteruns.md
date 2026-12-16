@@ -13,6 +13,7 @@ Accessor: `client.Suiteruns` · Source: `src/AmazonIotCore/Api/Suiteruns.cs` · 
 - **Signature**: `GetSuiteRun(GetSuiteRunRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SuiteDefinitionId`, `SuiteRunId`
 - **Returns**: `GetSuiteRunResponse`
+- **Result**: `Task<ApiResult<GetSuiteRunResponse, GetSuiteRunError>> GetSuiteRunAsResult(GetSuiteRunRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSuiteRunError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorResourceNotFoundException([NotNullWhen(true)] out ApiIotdeviceadvisorResourceNotFoundException? value)` [404] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.Suiteruns` · Source: `src/AmazonIotCore/Api/Suiteruns.cs` · 
 - **Signature**: `ListSuiteRuns(ListSuiteRunsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `suiteDefinitionId` ← `SuiteDefinitionId`, `suiteDefinitionVersion` ← `SuiteDefinitionVersion`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListSuiteRunsResponse`
+- **Result**: `Task<ApiResult<ListSuiteRunsResponse, ListSuiteRunsError>> ListSuiteRunsAsResult(ListSuiteRunsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSuiteRunsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -50,6 +52,7 @@ Accessor: `client.Suiteruns` · Source: `src/AmazonIotCore/Api/Suiteruns.cs` · 
 - **Signature**: `StartSuiteRun(StartSuiteRunRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SuiteDefinitionId`
 - **Returns**: `StartSuiteRunResponse`
+- **Result**: `Task<ApiResult<StartSuiteRunResponse, StartSuiteRunError>> StartSuiteRunAsResult(StartSuiteRunRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartSuiteRunError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorConflictException([NotNullWhen(true)] out ApiIotdeviceadvisorConflictException? value)` [400] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

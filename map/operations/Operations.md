@@ -13,6 +13,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `AssociateMulticastGroupWithFuotaTask2(AssociateMulticastGroupWithFuotaTask2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, AssociateMulticastGroupWithFuotaTask2Error>> AssociateMulticastGroupWithFuotaTask2AsResult(AssociateMulticastGroupWithFuotaTask2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssociateMulticastGroupWithFuotaTask2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -35,6 +36,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `PackageName`, `VersionName`
 - **Query params (wire ← C#)**: `clientToken` ← `ClientToken`
 - **Returns**: `AssociateSbomWithPackageVersionResponse`
+- **Result**: `Task<ApiResult<AssociateSbomWithPackageVersionResponse, AssociateSbomWithPackageVersionError>> AssociateSbomWithPackageVersionAsResult(AssociateSbomWithPackageVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssociateSbomWithPackageVersionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -57,6 +59,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `AssociateWirelessDeviceWithFuotaTask(AssociateWirelessDeviceWithFuotaTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, AssociateWirelessDeviceWithFuotaTaskError>> AssociateWirelessDeviceWithFuotaTaskAsResult(AssociateWirelessDeviceWithFuotaTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssociateWirelessDeviceWithFuotaTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -79,6 +82,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `AssociateWirelessDeviceWithMulticastGroup(AssociateWirelessDeviceWithMulticastGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, AssociateWirelessDeviceWithMulticastGroupError>> AssociateWirelessDeviceWithMulticastGroupAsResult(AssociateWirelessDeviceWithMulticastGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssociateWirelessDeviceWithMulticastGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -101,6 +105,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `CloseTunnel(CloseTunnelOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, CloseTunnelError>> CloseTunnelAsResult(CloseTunnelOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CloseTunnelError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [404] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -118,6 +123,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ClientId`
 - **Query params (wire ← C#)**: `cleanSession` ← `CleanSession`, `preventWillMessage` ← `PreventWillMessage`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, DeleteConnectionError>> DeleteConnectionAsResult(DeleteConnectionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteConnectionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetForbiddenException([NotNullWhen(true)] out ForbiddenException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -138,6 +144,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `TargetType`, `TargetName`
 - **Query params (wire ← C#)**: `targetType` ← `TargetType`, `targetName` ← `TargetName`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, DeleteV2LoggingLevelError>> DeleteV2LoggingLevelAsResult(DeleteV2LoggingLevelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteV2LoggingLevelError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -158,6 +165,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `Identifier`
 - **Query params (wire ← C#)**: `WirelessDeviceType` ← `WirelessDeviceType`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeregisterWirelessDeviceError>> DeregisterWirelessDeviceAsResult(DeregisterWirelessDeviceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeregisterWirelessDeviceError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -176,6 +184,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `DescribeEncryptionConfiguration(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `DescribeEncryptionConfigurationResponse`
+- **Result**: `Task<ApiResult<DescribeEncryptionConfigurationResponse, DescribeEncryptionConfigurationError>> DescribeEncryptionConfigurationAsResult(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeEncryptionConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -195,6 +204,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `DescribeTunnel(DescribeTunnelOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, DescribeTunnelError>> DescribeTunnelAsResult(DescribeTunnelOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeTunnelError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [404] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -211,6 +221,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `PackageName`, `VersionName`
 - **Query params (wire ← C#)**: `clientToken` ← `ClientToken`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DisassociateSbomFromPackageVersionError>> DisassociateSbomFromPackageVersionAsResult(DisassociateSbomFromPackageVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DisassociateSbomFromPackageVersionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -231,6 +242,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ClientId`
 - **Query params (wire ← C#)**: `includeSocketInformation` ← `IncludeSocketInformation`
 - **Returns**: `GetConnectionResponse`
+- **Result**: `Task<ApiResult<GetConnectionResponse, GetConnectionError>> GetConnectionAsResult(GetConnectionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetConnectionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetForbiddenException([NotNullWhen(true)] out ForbiddenException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -251,6 +263,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetEventConfigurationByResourceTypes(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetEventConfigurationByResourceTypesResponse`
+- **Result**: `Task<ApiResult<GetEventConfigurationByResourceTypesResponse, GetEventConfigurationByResourceTypesError>> GetEventConfigurationByResourceTypesAsResult(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetEventConfigurationByResourceTypesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -268,6 +281,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetMetricConfiguration(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetMetricConfigurationResponse`
+- **Result**: `Task<ApiResult<GetMetricConfigurationResponse, GetMetricConfigurationError>> GetMetricConfigurationAsResult(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetMetricConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -288,6 +302,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetMetrics(GetMetricsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetMetricsResponse`
+- **Result**: `Task<ApiResult<GetMetricsResponse, GetMetricsError>> GetMetricsAsResult(GetMetricsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetMetricsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -309,6 +324,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetPackageConfiguration(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetPackageConfigurationResponse`
+- **Result**: `Task<ApiResult<GetPackageConfigurationResponse, GetPackageConfigurationError>> GetPackageConfigurationAsResult(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetPackageConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -327,6 +343,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ResourceIdentifier`, `ResourceType`
 - **Query params (wire ← C#)**: `resourceType` ← `ResourceType`
 - **Returns**: `GetPositionResponse`
+- **Result**: `Task<ApiResult<GetPositionResponse, GetPositionError>> GetPositionAsResult(GetPositionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetPositionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -348,6 +365,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `GetPositionEstimate(GetPositionEstimateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `GetPositionEstimateResponse`
+- **Result**: `Task<ApiResult<GetPositionEstimateResponse, GetPositionEstimateError>> GetPositionEstimateAsResult(GetPositionEstimateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetPositionEstimateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -371,6 +389,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ResourceIdentifier`, `ResourceType`
 - **Query params (wire ← C#)**: `resourceType` ← `ResourceType`
 - **Returns**: `GetResourcePositionResponse`
+- **Result**: `Task<ApiResult<GetResourcePositionResponse, GetResourcePositionError>> GetResourcePositionAsResult(GetResourcePositionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetResourcePositionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -393,6 +412,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `GetRetainedMessage(GetRetainedMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Topic`
 - **Returns**: `GetRetainedMessageResponse`
+- **Result**: `Task<ApiResult<GetRetainedMessageResponse, GetRetainedMessageError>> GetRetainedMessageAsResult(GetRetainedMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetRetainedMessageError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetMethodNotAllowedException([NotNullWhen(true)] out MethodNotAllowedException? value)` [405] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -416,6 +436,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `GetServiceEndpoint(GetServiceEndpointRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `serviceType` ← `ServiceType`
 - **Returns**: `GetServiceEndpointResponse`
+- **Result**: `Task<ApiResult<GetServiceEndpointResponse, GetServiceEndpointError>> GetServiceEndpointAsResult(GetServiceEndpointRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetServiceEndpointError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -437,6 +458,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `GetSuiteRunReport(GetSuiteRunReportRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SuiteDefinitionId`, `SuiteRunId`
 - **Returns**: `GetSuiteRunReportResponse`
+- **Result**: `Task<ApiResult<GetSuiteRunReportResponse, GetSuiteRunReportError>> GetSuiteRunReportAsResult(GetSuiteRunReportRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSuiteRunReportError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorResourceNotFoundException([NotNullWhen(true)] out ApiIotdeviceadvisorResourceNotFoundException? value)` [404] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -455,6 +477,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `GetThingConnectivityData(GetThingConnectivityDataRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingName`
 - **Returns**: `GetThingConnectivityDataResponse`
+- **Result**: `Task<ApiResult<GetThingConnectivityDataResponse, GetThingConnectivityDataError>> GetThingConnectivityDataAsResult(GetThingConnectivityDataRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetThingConnectivityDataError>` — **Case A (typed)**
 - **Error accessors**: `TryGetIndexNotReadyException([NotNullWhen(true)] out IndexNotReadyException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -476,6 +499,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `GetV2LoggingOptions(GetV2LoggingOptionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `verbose` ← `Verbose`
 - **Returns**: `GetV2LoggingOptionsResponse`
+- **Result**: `Task<ApiResult<GetV2LoggingOptionsResponse, GetV2LoggingOptionsError>> GetV2LoggingOptionsAsResult(GetV2LoggingOptionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetV2LoggingOptionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNotConfiguredException([NotNullWhen(true)] out NotConfiguredException? value)` [404] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -495,6 +519,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `GetWirelessDeviceStatistics(GetWirelessDeviceStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `WirelessDeviceId`
 - **Returns**: `GetWirelessDeviceStatisticsResponse`
+- **Result**: `Task<ApiResult<GetWirelessDeviceStatisticsResponse, GetWirelessDeviceStatisticsError>> GetWirelessDeviceStatisticsAsResult(GetWirelessDeviceStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetWirelessDeviceStatisticsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -516,6 +541,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `GetWirelessGatewayFirmwareInformation(GetWirelessGatewayFirmwareInformationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `GetWirelessGatewayFirmwareInformationResponse`
+- **Result**: `Task<ApiResult<GetWirelessGatewayFirmwareInformationResponse, GetWirelessGatewayFirmwareInformationError>> GetWirelessGatewayFirmwareInformationAsResult(GetWirelessGatewayFirmwareInformationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetWirelessGatewayFirmwareInformationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -537,6 +563,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `GetWirelessGatewayStatistics(GetWirelessGatewayStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `WirelessGatewayId`
 - **Returns**: `GetWirelessGatewayStatisticsResponse`
+- **Result**: `Task<ApiResult<GetWirelessGatewayStatisticsResponse, GetWirelessGatewayStatisticsError>> GetWirelessGatewayStatisticsAsResult(GetWirelessGatewayStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetWirelessGatewayStatisticsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -559,6 +586,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ThingName`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `pageSize` ← `PageSize`
 - **Returns**: `ListNamedShadowsForThingResponse`
+- **Result**: `Task<ApiResult<ListNamedShadowsForThingResponse, ListNamedShadowsForThingError>> ListNamedShadowsForThingAsResult(ListNamedShadowsForThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListNamedShadowsForThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetMethodNotAllowedException([NotNullWhen(true)] out MethodNotAllowedException? value)` [405] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -582,6 +610,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `ListRetainedMessages(ListRetainedMessagesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListRetainedMessagesResponse`
+- **Result**: `Task<ApiResult<ListRetainedMessagesResponse, ListRetainedMessagesError>> ListRetainedMessagesAsResult(ListRetainedMessagesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListRetainedMessagesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetMethodNotAllowedException([NotNullWhen(true)] out MethodNotAllowedException? value)` [405] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -604,6 +633,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `PackageName`, `VersionName`
 - **Query params (wire ← C#)**: `validationResult` ← `ValidationResult`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListSbomValidationResultsResponse`
+- **Result**: `Task<ApiResult<ListSbomValidationResultsResponse, ListSbomValidationResultsError>> ListSbomValidationResultsAsResult(ListSbomValidationResultsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSbomValidationResultsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -625,6 +655,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ClientId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListSubscriptionsResponse`
+- **Result**: `Task<ApiResult<ListSubscriptionsResponse, ListSubscriptionsError>> ListSubscriptionsAsResult(ListSubscriptionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSubscriptionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetForbiddenException([NotNullWhen(true)] out ForbiddenException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -646,6 +677,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ThingName`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `thingPrincipalType` ← `ThingPrincipalType`
 - **Returns**: `ListThingPrincipalsV2Response`
+- **Result**: `Task<ApiResult<ListThingPrincipalsV2Response, ListThingPrincipalsV2Error>> ListThingPrincipalsV2AsResult(ListThingPrincipalsV2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListThingPrincipalsV2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -668,6 +700,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `ListTunnels(ListTunnelsOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, RawError>> ListTunnelsAsResult(ListTunnelsOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
@@ -681,6 +714,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `ListV2LoggingLevels(ListV2LoggingLevelsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `targetType` ← `TargetType`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListV2LoggingLevelsResponse`
+- **Result**: `Task<ApiResult<ListV2LoggingLevelsResponse, ListV2LoggingLevelsError>> ListV2LoggingLevelsAsResult(ListV2LoggingLevelsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListV2LoggingLevelsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetNotConfiguredException([NotNullWhen(true)] out NotConfiguredException? value)` [404] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -702,6 +736,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `ListWirelessDeviceImportTasks(ListWirelessDeviceImportTasksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListWirelessDeviceImportTasksResponse`
+- **Result**: `Task<ApiResult<ListWirelessDeviceImportTasksResponse, ListWirelessDeviceImportTasksError>> ListWirelessDeviceImportTasksAsResult(ListWirelessDeviceImportTasksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListWirelessDeviceImportTasksError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -724,6 +759,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `OpenTunnel(OpenTunnelOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, OpenTunnelError>> OpenTunnelAsResult(OpenTunnelOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<OpenTunnelError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [403] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -741,6 +777,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `Topic`
 - **Query params (wire ← C#)**: `qos` ← `Qos`, `retain` ← `Retain`, `contentType` ← `ContentTypeQuery`, `responseTopic` ← `ResponseTopic`, `messageExpiry` ← `MessageExpiry`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, PublishError>> PublishAsResult(PublishRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<PublishError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetMethodNotAllowedException([NotNullWhen(true)] out MethodNotAllowedException? value)` [405] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -762,6 +799,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `RotateTunnelAccessToken(RotateTunnelAccessTokenOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, RotateTunnelAccessTokenError>> RotateTunnelAccessTokenAsResult(RotateTunnelAccessTokenOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RotateTunnelAccessTokenError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [404] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -779,6 +817,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ClientId`, `Topic`
 - **Query params (wire ← C#)**: `topic` ← `Topic`, `contentType` ← `ContentTypeQuery`, `responseTopic` ← `ResponseTopic`, `confirmation` ← `Confirmation`, `timeout` ← `Timeout`
 - **Returns**: `SendDirectMessageResponse`
+- **Result**: `Task<ApiResult<SendDirectMessageResponse, SendDirectMessageError>> SendDirectMessageAsResult(SendDirectMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SendDirectMessageError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetForbiddenException([NotNullWhen(true)] out ForbiddenException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetRequestEntityTooLargeException([NotNullWhen(true)] out RequestEntityTooLargeException? value)` [413] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetGatewayTimeoutException([NotNullWhen(true)] out GatewayTimeoutException? value)` [504] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -802,6 +841,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `SetV2LoggingLevel(SetV2LoggingLevelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, SetV2LoggingLevelError>> SetV2LoggingLevelAsResult(SetV2LoggingLevelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SetV2LoggingLevelError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetNotConfiguredException([NotNullWhen(true)] out NotConfiguredException? value)` [404] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -821,6 +861,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `SetV2LoggingOptions(SetV2LoggingOptionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, SetV2LoggingOptionsError>> SetV2LoggingOptionsAsResult(SetV2LoggingOptionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<SetV2LoggingOptionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalException([NotNullWhen(true)] out InternalException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -840,6 +881,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `StartBulkAssociateWirelessDeviceWithMulticastGroup(StartBulkAssociateWirelessDeviceWithMulticastGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, StartBulkAssociateWirelessDeviceWithMulticastGroupError>> StartBulkAssociateWirelessDeviceWithMulticastGroupAsResult(StartBulkAssociateWirelessDeviceWithMulticastGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartBulkAssociateWirelessDeviceWithMulticastGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -861,6 +903,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `StartBulkDisassociateWirelessDeviceFromMulticastGroup(StartBulkDisassociateWirelessDeviceFromMulticastGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, StartBulkDisassociateWirelessDeviceFromMulticastGroupError>> StartBulkDisassociateWirelessDeviceFromMulticastGroupAsResult(StartBulkDisassociateWirelessDeviceFromMulticastGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartBulkDisassociateWirelessDeviceFromMulticastGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -881,6 +924,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `StartSingleWirelessDeviceImportTask(StartSingleWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `StartSingleWirelessDeviceImportTaskResponse`
+- **Result**: `Task<ApiResult<StartSingleWirelessDeviceImportTaskResponse, StartSingleWirelessDeviceImportTaskError>> StartSingleWirelessDeviceImportTaskAsResult(StartSingleWirelessDeviceImportTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartSingleWirelessDeviceImportTaskError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -904,6 +948,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `StopSuiteRun(StopSuiteRunRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SuiteDefinitionId`, `SuiteRunId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, StopSuiteRunError>> StopSuiteRunAsResult(StopSuiteRunRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StopSuiteRunError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorResourceNotFoundException([NotNullWhen(true)] out ApiIotdeviceadvisorResourceNotFoundException? value)` [404] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -922,6 +967,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `TestWirelessDevice(TestWirelessDeviceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Id`
 - **Returns**: `TestWirelessDeviceResponse`
+- **Result**: `Task<ApiResult<TestWirelessDeviceResponse, TestWirelessDeviceError>> TestWirelessDeviceAsResult(TestWirelessDeviceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<TestWirelessDeviceError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -940,6 +986,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `UpdateEncryptionConfiguration(UpdateEncryptionConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateEncryptionConfigurationError>> UpdateEncryptionConfigurationAsResult(UpdateEncryptionConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateEncryptionConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -959,6 +1006,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `UpdateEventConfigurationByResourceTypes(UpdateEventConfigurationByResourceTypesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateEventConfigurationByResourceTypesError>> UpdateEventConfigurationByResourceTypesAsResult(UpdateEventConfigurationByResourceTypesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateEventConfigurationByResourceTypesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -978,6 +1026,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Auth**: `options.Sigv4`
 - **Signature**: `UpdateMetricConfiguration(UpdateMetricConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateMetricConfigurationError>> UpdateMetricConfigurationAsResult(UpdateMetricConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateMetricConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessConflictException([NotNullWhen(true)] out ApiIotwirelessConflictException? value)` [409] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -999,6 +1048,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
 - **Signature**: `UpdatePackageConfiguration(UpdatePackageConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `clientToken` ← `ClientToken`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdatePackageConfigurationError>> UpdatePackageConfigurationAsResult(UpdatePackageConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdatePackageConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -1019,6 +1069,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ResourceIdentifier`, `ResourceType`
 - **Query params (wire ← C#)**: `resourceType` ← `ResourceType`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdatePositionError>> UpdatePositionAsResult(UpdatePositionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdatePositionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -1042,6 +1093,7 @@ Accessor: `client.Operations` · Source: `src/AmazonIotCore/Api/Operations.cs` �
   - required: `ResourceIdentifier`, `ResourceType`
 - **Query params (wire ← C#)**: `resourceType` ← `ResourceType`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateResourcePositionError>> UpdateResourcePositionAsResult(UpdateResourcePositionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateResourcePositionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotwirelessValidationException([NotNullWhen(true)] out ApiIotwirelessValidationException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetApiIotwirelessResourceNotFoundException([NotNullWhen(true)] out ApiIotwirelessResourceNotFoundException? value)` [404] · `TryGetApiIotwirelessThrottlingException([NotNullWhen(true)] out ApiIotwirelessThrottlingException? value)` [429] · `TryGetApiIotwirelessInternalServerException([NotNullWhen(true)] out ApiIotwirelessInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

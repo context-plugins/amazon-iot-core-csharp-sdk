@@ -13,6 +13,7 @@ Accessor: `client.ManagedJobTemplates` · Source: `src/AmazonIotCore/Api/Managed
   - required: `TemplateName`
 - **Query params (wire ← C#)**: `templateVersion` ← `TemplateVersion`
 - **Returns**: `DescribeManagedJobTemplateResponse`
+- **Result**: `Task<ApiResult<DescribeManagedJobTemplateResponse, DescribeManagedJobTemplateError>> DescribeManagedJobTemplateAsResult(DescribeManagedJobTemplateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeManagedJobTemplateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -31,6 +32,7 @@ Accessor: `client.ManagedJobTemplates` · Source: `src/AmazonIotCore/Api/Managed
 - **Signature**: `ListManagedJobTemplates(ListManagedJobTemplatesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `templateName` ← `TemplateName`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListManagedJobTemplatesResponse`
+- **Result**: `Task<ApiResult<ListManagedJobTemplatesResponse, ListManagedJobTemplatesError>> ListManagedJobTemplatesAsResult(ListManagedJobTemplatesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListManagedJobTemplatesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

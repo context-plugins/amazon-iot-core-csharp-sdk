@@ -12,6 +12,7 @@ Accessor: `client.DynamicThingGroups` · Source: `src/AmazonIotCore/Api/DynamicT
 - **Signature**: `CreateDynamicThingGroup(CreateDynamicThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingGroupName`
 - **Returns**: `CreateDynamicThingGroupResponse`
+- **Result**: `Task<ApiResult<CreateDynamicThingGroupResponse, CreateDynamicThingGroupError>> CreateDynamicThingGroupAsResult(CreateDynamicThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateDynamicThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidQueryException([NotNullWhen(true)] out InvalidQueryException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -34,6 +35,7 @@ Accessor: `client.DynamicThingGroups` · Source: `src/AmazonIotCore/Api/DynamicT
   - required: `ThingGroupName`
 - **Query params (wire ← C#)**: `expectedVersion` ← `ExpectedVersion`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteDynamicThingGroupError>> DeleteDynamicThingGroupAsResult(DeleteDynamicThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteDynamicThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -51,6 +53,7 @@ Accessor: `client.DynamicThingGroups` · Source: `src/AmazonIotCore/Api/DynamicT
 - **Signature**: `UpdateDynamicThingGroup(UpdateDynamicThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingGroupName`
 - **Returns**: `UpdateDynamicThingGroupResponse`
+- **Result**: `Task<ApiResult<UpdateDynamicThingGroupResponse, UpdateDynamicThingGroupError>> UpdateDynamicThingGroupAsResult(UpdateDynamicThingGroupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateDynamicThingGroupError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidQueryException([NotNullWhen(true)] out InvalidQueryException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetVersionConflictException([NotNullWhen(true)] out VersionConflictException? value)` [409] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

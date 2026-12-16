@@ -12,6 +12,7 @@ Accessor: `client.Suitedefinitions` · Source: `src/AmazonIotCore/Api/Suitedefin
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateSuiteDefinition(CreateSuiteDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateSuiteDefinitionResponse`
+- **Result**: `Task<ApiResult<CreateSuiteDefinitionResponse, CreateSuiteDefinitionError>> CreateSuiteDefinitionAsResult(CreateSuiteDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateSuiteDefinitionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -31,6 +32,7 @@ Accessor: `client.Suitedefinitions` · Source: `src/AmazonIotCore/Api/Suitedefin
 - **Signature**: `DeleteSuiteDefinition(DeleteSuiteDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SuiteDefinitionId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteSuiteDefinitionError>> DeleteSuiteDefinitionAsResult(DeleteSuiteDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteSuiteDefinitionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -49,6 +51,7 @@ Accessor: `client.Suitedefinitions` · Source: `src/AmazonIotCore/Api/Suitedefin
   - required: `SuiteDefinitionId`
 - **Query params (wire ← C#)**: `suiteDefinitionVersion` ← `SuiteDefinitionVersion`
 - **Returns**: `GetSuiteDefinitionResponse`
+- **Result**: `Task<ApiResult<GetSuiteDefinitionResponse, GetSuiteDefinitionError>> GetSuiteDefinitionAsResult(GetSuiteDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSuiteDefinitionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorResourceNotFoundException([NotNullWhen(true)] out ApiIotdeviceadvisorResourceNotFoundException? value)` [404] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -68,6 +71,7 @@ Accessor: `client.Suitedefinitions` · Source: `src/AmazonIotCore/Api/Suitedefin
 - **Signature**: `ListSuiteDefinitions(ListSuiteDefinitionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListSuiteDefinitionsResponse`
+- **Result**: `Task<ApiResult<ListSuiteDefinitionsResponse, ListSuiteDefinitionsError>> ListSuiteDefinitionsAsResult(ListSuiteDefinitionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSuiteDefinitionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -86,6 +90,7 @@ Accessor: `client.Suitedefinitions` · Source: `src/AmazonIotCore/Api/Suitedefin
 - **Signature**: `UpdateSuiteDefinition(UpdateSuiteDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SuiteDefinitionId`
 - **Returns**: `UpdateSuiteDefinitionResponse`
+- **Result**: `Task<ApiResult<UpdateSuiteDefinitionResponse, UpdateSuiteDefinitionError>> UpdateSuiteDefinitionAsResult(UpdateSuiteDefinitionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateSuiteDefinitionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetApiIotdeviceadvisorValidationException([NotNullWhen(true)] out ApiIotdeviceadvisorValidationException? value)` [400] · `TryGetApiIotdeviceadvisorInternalServerException([NotNullWhen(true)] out ApiIotdeviceadvisorInternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

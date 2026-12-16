@@ -54,6 +54,30 @@ public sealed class LogLevels
             cancellationToken);
 
     /// <summary>
+    /// Get Log Levels By Resource Types
+    /// </summary>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetLogLevelsByResourceTypesResponse"/> of <see cref="GetLogLevelsByResourceTypesError"/> instance.</returns>
+    /// <remarks>
+    /// Returns current default log levels or log levels by resource types. Based on the resource type, log levels can be returned for wireless device, wireless gateway, or FUOTA task log options.
+    /// </remarks>
+    public Task<ApiResult<GetLogLevelsByResourceTypesResponse, GetLogLevelsByResourceTypesError>> GetLogLevelsByResourceTypesAsResult(RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/log-levels"),
+            [],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetLogLevelsByResourceTypesResponse>(),
+            GetLogLevelsByResourceTypesError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Get Resource Log Level
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -68,6 +92,32 @@ public sealed class LogLevels
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/log-levels/{ResourceIdentifier}"),
+            [new TemplateParam("ResourceIdentifier", request.ResourceIdentifier)],
+            [new Param("resourceType", request.ResourceType)],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetResourceLogLevelResponse>(),
+            GetResourceLogLevelError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Get Resource Log Level
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetResourceLogLevelResponse"/> of <see cref="GetResourceLogLevelError"/> instance.</returns>
+    /// <remarks>
+    /// Fetches the log-level override, if any, for a given resource ID and resource type..
+    /// </remarks>
+    public Task<ApiResult<GetResourceLogLevelResponse, GetResourceLogLevelError>> GetResourceLogLevelAsResult(GetResourceLogLevelRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/log-levels/{ResourceIdentifier}"),
             [new TemplateParam("ResourceIdentifier", request.ResourceIdentifier)],
             [new Param("resourceType", request.ResourceType)],
@@ -108,6 +158,32 @@ public sealed class LogLevels
             cancellationToken);
 
     /// <summary>
+    /// Put Resource Log Level
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="PutResourceLogLevelError"/> instance.</returns>
+    /// <remarks>
+    /// Sets the log-level override for a resource ID and resource type. A limit of 200 log level override can be set per account.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, PutResourceLogLevelError>> PutResourceLogLevelAsResult(PutResourceLogLevelRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/log-levels/{ResourceIdentifier}"),
+            [new TemplateParam("ResourceIdentifier", request.ResourceIdentifier)],
+            [new Param("resourceType", request.ResourceType)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Put,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            PutResourceLogLevelError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Reset All Resource Log Levels
     /// </summary>
     /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
@@ -120,6 +196,30 @@ public sealed class LogLevels
     public Task<IReadOnlyDictionary<string, JsonElement>> ResetAllResourceLogLevels(RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/log-levels"),
+            [],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            ResetAllResourceLogLevelsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Reset All Resource Log Levels
+    /// </summary>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="ResetAllResourceLogLevelsError"/> instance.</returns>
+    /// <remarks>
+    /// Removes the log-level overrides for all resources; wireless devices, wireless gateways, and FUOTA tasks.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, ResetAllResourceLogLevelsError>> ResetAllResourceLogLevelsAsResult(RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/log-levels"),
             [],
             [],
@@ -160,6 +260,32 @@ public sealed class LogLevels
             cancellationToken);
 
     /// <summary>
+    /// Reset Resource Log Level
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="ResetResourceLogLevelError"/> instance.</returns>
+    /// <remarks>
+    /// Removes the log-level override, if any, for a specific resource ID and resource type. It can be used for a wireless device, a wireless gateway, or a FUOTA task.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, ResetResourceLogLevelError>> ResetResourceLogLevelAsResult(ResetResourceLogLevelRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/log-levels/{ResourceIdentifier}"),
+            [new TemplateParam("ResourceIdentifier", request.ResourceIdentifier)],
+            [new Param("resourceType", request.ResourceType)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            ResetResourceLogLevelError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Update Log Levels By Resource Types
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -174,6 +300,32 @@ public sealed class LogLevels
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/log-levels"),
+            [],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            UpdateLogLevelsByResourceTypesError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Update Log Levels By Resource Types
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="UpdateLogLevelsByResourceTypesError"/> instance.</returns>
+    /// <remarks>
+    /// Set default log level, or log levels by resource types. This can be for wireless device, wireless gateway, or FUOTA task log options, and is used to control the log messages that'll be displayed in CloudWatch.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateLogLevelsByResourceTypesError>> UpdateLogLevelsByResourceTypesAsResult(UpdateLogLevelsByResourceTypesRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/log-levels"),
             [],
             [],

@@ -12,6 +12,7 @@ Accessor: `client.Commands` · Source: `src/AmazonIotCore/Api/Commands.cs` · 5 
 - **Signature**: `CreateCommand(CreateCommandRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CommandId`
 - **Returns**: `CreateCommandResponse`
+- **Result**: `Task<ApiResult<CreateCommandResponse, CreateCommandError>> CreateCommandAsResult(CreateCommandRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateCommandError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.Commands` · Source: `src/AmazonIotCore/Api/Commands.cs` · 5 
 - **Signature**: `DeleteCommand(DeleteCommandRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CommandId`
 - **Returns**: `DeleteCommandResponse`
+- **Result**: `Task<ApiResult<DeleteCommandResponse, DeleteCommandError>> DeleteCommandAsResult(DeleteCommandRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteCommandError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -50,6 +52,7 @@ Accessor: `client.Commands` · Source: `src/AmazonIotCore/Api/Commands.cs` · 5 
 - **Signature**: `GetCommand(GetCommandRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CommandId`
 - **Returns**: `GetCommandResponse`
+- **Result**: `Task<ApiResult<GetCommandResponse, GetCommandError>> GetCommandAsResult(GetCommandRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetCommandError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -68,6 +71,7 @@ Accessor: `client.Commands` · Source: `src/AmazonIotCore/Api/Commands.cs` · 5 
 - **Signature**: `ListCommands(ListCommandsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`, `namespace` ← `Namespace`, `commandParameterName` ← `CommandParameterName`, `sortOrder` ← `SortOrder`
 - **Returns**: `ListCommandsResponse`
+- **Result**: `Task<ApiResult<ListCommandsResponse, ListCommandsError>> ListCommandsAsResult(ListCommandsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListCommandsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -87,6 +91,7 @@ Accessor: `client.Commands` · Source: `src/AmazonIotCore/Api/Commands.cs` · 5 
 - **Signature**: `UpdateCommand(UpdateCommandRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CommandId`
 - **Returns**: `UpdateCommandResponse`
+- **Result**: `Task<ApiResult<UpdateCommandResponse, UpdateCommandError>> UpdateCommandAsResult(UpdateCommandRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateCommandError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

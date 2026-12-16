@@ -20,8 +20,9 @@ public record AwsJobAbortCriteria
     /// <summary>
     /// The type of job action to take to initiate the job abort.
     /// </summary>
+    [JsonInclude]
     [JsonPropertyName("action")]
-    public string Action { get; } = "CANCEL";
+    public string Action { get; private init; } = "CANCEL";
 
     /// <summary>
     /// The minimum percentage of job execution failures that must occur to initiate the job abort. Amazon Web Services IoT Core supports up to two digits after the decimal (for example, 10.9 and 10.99, but not 10.999).

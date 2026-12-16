@@ -13,6 +13,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
   - required: `JobId`
 - **Query params (wire ← C#)**: `namespaceId` ← `NamespaceId`
 - **Returns**: `AssociateTargetsWithJobResponse`
+- **Result**: `Task<ApiResult<AssociateTargetsWithJobResponse, AssociateTargetsWithJobError>> AssociateTargetsWithJobAsResult(AssociateTargetsWithJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssociateTargetsWithJobError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -34,6 +35,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
   - required: `JobId`
 - **Query params (wire ← C#)**: `force` ← `Force`
 - **Returns**: `CancelJobResponse`
+- **Result**: `Task<ApiResult<CancelJobResponse, CancelJobError>> CancelJobAsResult(CancelJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CancelJobError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -54,6 +56,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
 - **Signature**: `CreateJob(CreateJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `JobId`
 - **Returns**: `CreateJobResponse`
+- **Result**: `Task<ApiResult<CreateJobResponse, CreateJobError>> CreateJobAsResult(CreateJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateJobError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetResourceAlreadyExistsException([NotNullWhen(true)] out ResourceAlreadyExistsException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -76,6 +79,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
   - required: `JobId`
 - **Query params (wire ← C#)**: `force` ← `Force`, `namespaceId` ← `NamespaceId`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, DeleteJobError>> DeleteJobAsResult(DeleteJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteJobError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetInvalidStateTransitionException([NotNullWhen(true)] out InvalidStateTransitionException? value)` [409] · `TryGetLimitExceededException([NotNullWhen(true)] out LimitExceededException? value)` [410] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -96,6 +100,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
   - required: `JobId`
 - **Query params (wire ← C#)**: `beforeSubstitution` ← `BeforeSubstitution`
 - **Returns**: `DescribeJobResponse`
+- **Result**: `Task<ApiResult<DescribeJobResponse, DescribeJobError>> DescribeJobAsResult(DescribeJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeJobError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -115,6 +120,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
   - required: `JobId`, `ThingName`
 - **Query params (wire ← C#)**: `executionNumber` ← `ExecutionNumber`
 - **Returns**: `DescribeJobExecutionResponse`
+- **Result**: `Task<ApiResult<DescribeJobExecutionResponse, DescribeJobExecutionError>> DescribeJobExecutionAsResult(DescribeJobExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeJobExecutionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -134,6 +140,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
   - required: `JobId`
 - **Query params (wire ← C#)**: `beforeSubstitution` ← `BeforeSubstitution`
 - **Returns**: `GetJobDocumentResponse`
+- **Result**: `Task<ApiResult<GetJobDocumentResponse, GetJobDocumentError>> GetJobDocumentAsResult(GetJobDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetJobDocumentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -153,6 +160,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
   - required: `JobId`
 - **Query params (wire ← C#)**: `status` ← `Status`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListJobExecutionsForJobResponse`
+- **Result**: `Task<ApiResult<ListJobExecutionsForJobResponse, ListJobExecutionsForJobError>> ListJobExecutionsForJobAsResult(ListJobExecutionsForJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListJobExecutionsForJobError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -173,6 +181,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
   - required: `ThingName`
 - **Query params (wire ← C#)**: `status` ← `Status`, `namespaceId` ← `NamespaceId`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`, `jobId` ← `JobId`
 - **Returns**: `ListJobExecutionsForThingResponse`
+- **Result**: `Task<ApiResult<ListJobExecutionsForThingResponse, ListJobExecutionsForThingError>> ListJobExecutionsForThingAsResult(ListJobExecutionsForThingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListJobExecutionsForThingError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -192,6 +201,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
 - **Signature**: `ListJobs(ListJobsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `status` ← `Status`, `targetSelection` ← `TargetSelection`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`, `thingGroupName` ← `ThingGroupName`, `thingGroupId` ← `ThingGroupId`, `namespaceId` ← `NamespaceId`
 - **Returns**: `ListJobsResponse`
+- **Result**: `Task<ApiResult<ListJobsResponse, ListJobsError>> ListJobsAsResult(ListJobsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListJobsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -213,6 +223,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
 - **Signature**: `StartNextPendingJobExecution(StartNextPendingJobExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `ThingName`
 - **Returns**: `StartNextPendingJobExecutionResponse`
+- **Result**: `Task<ApiResult<StartNextPendingJobExecutionResponse, StartNextPendingJobExecutionError>> StartNextPendingJobExecutionAsResult(StartNextPendingJobExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartNextPendingJobExecutionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetCertificateValidationException([NotNullWhen(true)] out CertificateValidationException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetDataJobsIotThrottlingException([NotNullWhen(true)] out DataJobsIotThrottlingException? value)` [429] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -234,6 +245,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
   - required: `JobId`
 - **Query params (wire ← C#)**: `namespaceId` ← `NamespaceId`
 - **Returns**: `string`
+- **Result**: `Task<ApiResult<string, UpdateJobError>> UpdateJobAsResult(UpdateJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateJobError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -253,6 +265,7 @@ Accessor: `client.Jobs` · Source: `src/AmazonIotCore/Api/Jobs.cs` · 13 operati
 - **Signature**: `UpdateJobExecution(UpdateJobExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `JobId`, `ThingName`
 - **Returns**: `UpdateJobExecutionResponse`
+- **Result**: `Task<ApiResult<UpdateJobExecutionResponse, UpdateJobExecutionError>> UpdateJobExecutionAsResult(UpdateJobExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateJobExecutionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetCertificateValidationException([NotNullWhen(true)] out CertificateValidationException? value)` [400] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetDataJobsIotInvalidStateTransitionException([NotNullWhen(true)] out DataJobsIotInvalidStateTransitionException? value)` [409] · `TryGetDataJobsIotThrottlingException([NotNullWhen(true)] out DataJobsIotThrottlingException? value)` [429] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

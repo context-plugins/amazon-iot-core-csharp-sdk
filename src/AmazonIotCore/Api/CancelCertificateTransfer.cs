@@ -51,4 +51,30 @@ public sealed class CancelCertificateTransfer
             _auth.Sigv4,
             requestOptions,
             cancellationToken);
+
+    /// <summary>
+    /// Cancel Certificate Transfer
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="string"/> of <see cref="CancelCertificateTransferError"/> instance.</returns>
+    /// <remarks>
+    /// Cancels a pending transfer for the specified certificate. Note Only the transfer source account can use this operation to cancel a transfer. (Transfer destinations can use RejectCertificateTransfer instead.) After transfer, IoT returns the certificate to the source account in the INACTIVE state. After the destination account has accepted the transfer, the transfer cannot be cancelled. After a certificate transfer is cancelled, the status of the certificate changes from PENDING_TRANSFER to INACTIVE. Requires permission to access the CancelCertificateTransfer action.
+    /// </remarks>
+    public Task<ApiResult<string, CancelCertificateTransferError>> CancelCertificateTransferInvokeAsResult(CancelCertificateTransferRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/cancel-certificate-transfer/{certificateId}"),
+            [new TemplateParam("certificateId", request.CertificateId)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            new HttpMethod("PATCH"),
+            EmptyBody.Instance,
+            JsonResponse.Create<string>(),
+            CancelCertificateTransferError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
 }

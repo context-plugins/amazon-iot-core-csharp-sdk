@@ -53,6 +53,32 @@ public sealed class ManagedJobTemplates
             cancellationToken);
 
     /// <summary>
+    /// Describe Managed Job Template
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="DescribeManagedJobTemplateResponse"/> of <see cref="DescribeManagedJobTemplateError"/> instance.</returns>
+    /// <remarks>
+    /// View details of a managed job template.
+    /// </remarks>
+    public Task<ApiResult<DescribeManagedJobTemplateResponse, DescribeManagedJobTemplateError>> DescribeManagedJobTemplateAsResult(DescribeManagedJobTemplateRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/managed-job-templates/{templateName}"),
+            [new TemplateParam("templateName", request.TemplateName)],
+            [new Param("templateVersion", request.TemplateVersion)],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<DescribeManagedJobTemplateResponse>(),
+            DescribeManagedJobTemplateError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// List Managed Job Templates
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -67,6 +93,36 @@ public sealed class ManagedJobTemplates
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/managed-job-templates"),
+            [],
+            [
+                new Param("templateName", request.TemplateName),
+                new Param("maxResults", request.MaxResults),
+                new Param("nextToken", request.NextToken),
+            ],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListManagedJobTemplatesResponse>(),
+            ListManagedJobTemplatesError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// List Managed Job Templates
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListManagedJobTemplatesResponse"/> of <see cref="ListManagedJobTemplatesError"/> instance.</returns>
+    /// <remarks>
+    /// Returns a list of managed job templates.
+    /// </remarks>
+    public Task<ApiResult<ListManagedJobTemplatesResponse, ListManagedJobTemplatesError>> ListManagedJobTemplatesAsResult(ListManagedJobTemplatesRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/managed-job-templates"),
             [],
             [

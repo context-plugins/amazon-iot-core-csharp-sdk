@@ -13,6 +13,7 @@ Accessor: `client.CertificatesByCa` · Source: `src/AmazonIotCore/Api/Certificat
   - required: `CaCertificateId`
 - **Query params (wire ← C#)**: `pageSize` ← `PageSize`, `marker` ← `Marker`, `isAscendingOrder` ← `IsAscendingOrder`
 - **Returns**: `ListCertificatesByCaResponse`
+- **Result**: `Task<ApiResult<ListCertificatesByCaResponse, ListCertificatesByCaError>> ListCertificatesByCaAsResult(ListCertificatesByCaRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListCertificatesByCaError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

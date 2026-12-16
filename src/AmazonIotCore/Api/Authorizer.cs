@@ -56,6 +56,32 @@ public sealed class Authorizer
             cancellationToken);
 
     /// <summary>
+    /// Create Authorizer
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="CreateAuthorizerResponse"/> of <see cref="CreateAuthorizerError"/> instance.</returns>
+    /// <remarks>
+    /// Creates an authorizer. Requires permission to access the CreateAuthorizer action.
+    /// </remarks>
+    public Task<ApiResult<CreateAuthorizerResponse, CreateAuthorizerError>> CreateAuthorizerAsResult(CreateAuthorizerRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/authorizer/{authorizerName}"),
+            [new TemplateParam("authorizerName", request.AuthorizerName)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<CreateAuthorizerResponse>(),
+            CreateAuthorizerError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Delete Authorizer
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -83,6 +109,32 @@ public sealed class Authorizer
             cancellationToken);
 
     /// <summary>
+    /// Delete Authorizer
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="DeleteAuthorizerError"/> instance.</returns>
+    /// <remarks>
+    /// Deletes an authorizer. Requires permission to access the DeleteAuthorizer action.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteAuthorizerError>> DeleteAuthorizerAsResult(DeleteAuthorizerRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/authorizer/{authorizerName}"),
+            [new TemplateParam("authorizerName", request.AuthorizerName)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            DeleteAuthorizerError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Describe Authorizer
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -97,6 +149,32 @@ public sealed class Authorizer
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/authorizer/{authorizerName}"),
+            [new TemplateParam("authorizerName", request.AuthorizerName)],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<DescribeAuthorizerResponse>(),
+            DescribeAuthorizerError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Describe Authorizer
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="DescribeAuthorizerResponse"/> of <see cref="DescribeAuthorizerError"/> instance.</returns>
+    /// <remarks>
+    /// Describes an authorizer. Requires permission to access the DescribeAuthorizer action.
+    /// </remarks>
+    public Task<ApiResult<DescribeAuthorizerResponse, DescribeAuthorizerError>> DescribeAuthorizerAsResult(DescribeAuthorizerRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/authorizer/{authorizerName}"),
             [new TemplateParam("authorizerName", request.AuthorizerName)],
             [],
@@ -142,6 +220,37 @@ public sealed class Authorizer
             cancellationToken);
 
     /// <summary>
+    /// List Authorizers
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListAuthorizersResponse"/> of <see cref="ListAuthorizersError"/> instance.</returns>
+    /// <remarks>
+    /// Lists the authorizers registered in your account. Requires permission to access the ListAuthorizers action.
+    /// </remarks>
+    public Task<ApiResult<ListAuthorizersResponse, ListAuthorizersError>> ListAuthorizersAsResult(ListAuthorizersRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/authorizers"),
+            [],
+            [
+                new Param("pageSize", request.PageSize),
+                new Param("marker", request.Marker),
+                new Param("isAscendingOrder", request.IsAscendingOrder),
+                new Param("status", request.Status),
+            ],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListAuthorizersResponse>(),
+            ListAuthorizersError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Test Invoke Authorizer
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -169,6 +278,32 @@ public sealed class Authorizer
             cancellationToken);
 
     /// <summary>
+    /// Test Invoke Authorizer
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="TestInvokeAuthorizerResponse"/> of <see cref="TestInvokeAuthorizerError"/> instance.</returns>
+    /// <remarks>
+    /// Tests a custom authorization behavior by invoking a specified custom authorizer. Use this to test and debug the custom authorization behavior of devices that connect to the IoT device gateway. Requires permission to access the TestInvokeAuthorizer action.
+    /// </remarks>
+    public Task<ApiResult<TestInvokeAuthorizerResponse, TestInvokeAuthorizerError>> TestInvokeAuthorizerAsResult(TestInvokeAuthorizerRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/authorizer/{authorizerName}/test"),
+            [new TemplateParam("authorizerName", request.AuthorizerName)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<TestInvokeAuthorizerResponse>(),
+            TestInvokeAuthorizerError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Update Authorizer
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -183,6 +318,32 @@ public sealed class Authorizer
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/authorizer/{authorizerName}"),
+            [new TemplateParam("authorizerName", request.AuthorizerName)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Put,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<UpdateAuthorizerResponse>(),
+            UpdateAuthorizerError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Update Authorizer
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="UpdateAuthorizerResponse"/> of <see cref="UpdateAuthorizerError"/> instance.</returns>
+    /// <remarks>
+    /// Updates an authorizer. Requires permission to access the UpdateAuthorizer action.
+    /// </remarks>
+    public Task<ApiResult<UpdateAuthorizerResponse, UpdateAuthorizerError>> UpdateAuthorizerAsResult(UpdateAuthorizerRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/authorizer/{authorizerName}"),
             [new TemplateParam("authorizerName", request.AuthorizerName)],
             [],

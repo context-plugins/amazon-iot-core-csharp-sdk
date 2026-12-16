@@ -56,6 +56,32 @@ public sealed class NetworkAnalyzerConfigurationsApi
             cancellationToken);
 
     /// <summary>
+    /// Create Network Analyzer Configuration
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="CreateNetworkAnalyzerConfigurationResponse"/> of <see cref="CreateNetworkAnalyzerConfigurationError"/> instance.</returns>
+    /// <remarks>
+    /// Creates a new network analyzer configuration.
+    /// </remarks>
+    public Task<ApiResult<CreateNetworkAnalyzerConfigurationResponse, CreateNetworkAnalyzerConfigurationError>> CreateNetworkAnalyzerConfigurationAsResult(CreateNetworkAnalyzerConfigurationRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/network-analyzer-configurations"),
+            [],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<CreateNetworkAnalyzerConfigurationResponse>(),
+            CreateNetworkAnalyzerConfigurationError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Delete Network Analyzer Configuration
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -70,6 +96,32 @@ public sealed class NetworkAnalyzerConfigurationsApi
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/network-analyzer-configurations/{ConfigurationName}"),
+            [new TemplateParam("ConfigurationName", request.ConfigurationName)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            DeleteNetworkAnalyzerConfigurationError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Delete Network Analyzer Configuration
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="DeleteNetworkAnalyzerConfigurationError"/> instance.</returns>
+    /// <remarks>
+    /// Deletes a network analyzer configuration.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteNetworkAnalyzerConfigurationError>> DeleteNetworkAnalyzerConfigurationAsResult(DeleteNetworkAnalyzerConfigurationRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/network-analyzer-configurations/{ConfigurationName}"),
             [new TemplateParam("ConfigurationName", request.ConfigurationName)],
             [],
@@ -110,6 +162,32 @@ public sealed class NetworkAnalyzerConfigurationsApi
             cancellationToken);
 
     /// <summary>
+    /// Get Network Analyzer Configuration
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetNetworkAnalyzerConfigurationResponse"/> of <see cref="GetNetworkAnalyzerConfigurationError"/> instance.</returns>
+    /// <remarks>
+    /// Get network analyzer configuration.
+    /// </remarks>
+    public Task<ApiResult<GetNetworkAnalyzerConfigurationResponse, GetNetworkAnalyzerConfigurationError>> GetNetworkAnalyzerConfigurationAsResult(GetNetworkAnalyzerConfigurationRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/network-analyzer-configurations/{ConfigurationName}"),
+            [new TemplateParam("ConfigurationName", request.ConfigurationName)],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetNetworkAnalyzerConfigurationResponse>(),
+            GetNetworkAnalyzerConfigurationError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// List Network Analyzer Configurations
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -137,6 +215,32 @@ public sealed class NetworkAnalyzerConfigurationsApi
             cancellationToken);
 
     /// <summary>
+    /// List Network Analyzer Configurations
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListNetworkAnalyzerConfigurationsResponse"/> of <see cref="ListNetworkAnalyzerConfigurationsError"/> instance.</returns>
+    /// <remarks>
+    /// Lists the network analyzer configurations.
+    /// </remarks>
+    public Task<ApiResult<ListNetworkAnalyzerConfigurationsResponse, ListNetworkAnalyzerConfigurationsError>> ListNetworkAnalyzerConfigurationsAsResult(ListNetworkAnalyzerConfigurationsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Secondary("/network-analyzer-configurations"),
+            [],
+            [new Param("maxResults", request.MaxResults), new Param("nextToken", request.NextToken)],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListNetworkAnalyzerConfigurationsResponse>(),
+            ListNetworkAnalyzerConfigurationsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Update Network Analyzer Configuration
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -151,6 +255,32 @@ public sealed class NetworkAnalyzerConfigurationsApi
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Secondary("/network-analyzer-configurations/{ConfigurationName}"),
+            [new TemplateParam("ConfigurationName", request.ConfigurationName)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            new HttpMethod("PATCH"),
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            UpdateNetworkAnalyzerConfigurationError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Update Network Analyzer Configuration
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="UpdateNetworkAnalyzerConfigurationError"/> instance.</returns>
+    /// <remarks>
+    /// Update network analyzer configuration.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateNetworkAnalyzerConfigurationError>> UpdateNetworkAnalyzerConfigurationAsResult(UpdateNetworkAnalyzerConfigurationRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Secondary("/network-analyzer-configurations/{ConfigurationName}"),
             [new TemplateParam("ConfigurationName", request.ConfigurationName)],
             [],

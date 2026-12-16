@@ -11,6 +11,7 @@ Accessor: `client.SecurityProfileBehaviors` · Source: `src/AmazonIotCore/Api/Se
 - **Auth**: `options.Sigv4`
 - **Signature**: `ValidateSecurityProfileBehaviors(ValidateSecurityProfileBehaviorsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ValidateSecurityProfileBehaviorsResponse`
+- **Result**: `Task<ApiResult<ValidateSecurityProfileBehaviorsResponse, ValidateSecurityProfileBehaviorsError>> ValidateSecurityProfileBehaviorsAsResult(ValidateSecurityProfileBehaviorsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ValidateSecurityProfileBehaviorsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

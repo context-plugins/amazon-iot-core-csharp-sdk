@@ -52,6 +52,30 @@ public sealed class LoggingOptionsApi
             cancellationToken);
 
     /// <summary>
+    /// Get Logging Options
+    /// </summary>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetLoggingOptionsResponse"/> of <see cref="GetLoggingOptionsError"/> instance.</returns>
+    /// <remarks>
+    /// Gets the logging options. NOTE: use of this command is not recommended. Use GetV2LoggingOptions instead. Requires permission to access the GetLoggingOptions action.
+    /// </remarks>
+    public Task<ApiResult<GetLoggingOptionsResponse, GetLoggingOptionsError>> GetLoggingOptionsAsResult(RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/loggingOptions"),
+            [],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetLoggingOptionsResponse>(),
+            GetLoggingOptionsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Set Logging Options
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -66,6 +90,32 @@ public sealed class LoggingOptionsApi
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/loggingOptions"),
+            [],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<string>(),
+            SetLoggingOptionsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Set Logging Options
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="string"/> of <see cref="SetLoggingOptionsError"/> instance.</returns>
+    /// <remarks>
+    /// Sets the logging options. NOTE: use of this command is not recommended. Use SetV2LoggingOptions instead. Requires permission to access the SetLoggingOptions action.
+    /// </remarks>
+    public Task<ApiResult<string, SetLoggingOptionsError>> SetLoggingOptionsAsResult(SetLoggingOptionsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/loggingOptions"),
             [],
             [],

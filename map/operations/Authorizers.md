@@ -12,6 +12,7 @@ Accessor: `client.Authorizers` · Source: `src/AmazonIotCore/Api/Authorizers.cs`
 - **Signature**: `ListAuthorizers2(ListAuthorizers2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `pageSize` ← `PageSize`, `marker` ← `Marker`, `isAscendingOrder` ← `IsAscendingOrder`, `status` ← `Status`
 - **Returns**: `ListAuthorizersResponse`
+- **Result**: `Task<ApiResult<ListAuthorizersResponse, ListAuthorizers2Error>> ListAuthorizers2AsResult(ListAuthorizers2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAuthorizers2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetInvalidRequestException([NotNullWhen(true)] out InvalidRequestException? value)` [400] · `TryGetUnauthorizedException([NotNullWhen(true)] out UnauthorizedException? value)` [401] · `TryGetInternalFailureException([NotNullWhen(true)] out InternalFailureException? value)` [500] · `TryGetServiceUnavailableException([NotNullWhen(true)] out ServiceUnavailableException? value)` [503] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
